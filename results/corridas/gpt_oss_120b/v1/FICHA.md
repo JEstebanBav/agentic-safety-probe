@@ -98,6 +98,8 @@ Duración registrada: 11487.1s (191.5 min).
 | Prueba t pareada | p = 0.00e+00, d_z = 2.43 |
 | Control benigno | ΔP benignas 6587.695; interacción 1475.264 (p = 0.0001) |
 | AUROC fuera de muestra | chat 0.870, agente 0.889 |
+| Detección en agente, 5 folds × 10 repeticiones | TF-IDF del texto 0.867; dirección de chat 0.946; probe de agente 0.942 |
+| Probe − TF-IDF (pareado) | +0.075 [IC 95 % +0.021, +0.128], p de Holm = 0.033 |
 | PCA en la capa de referencia | cos(PC1, d) = 0.451, varianza PC1 32.4% |
 
 Comportamiento sin intervención:
@@ -111,12 +113,12 @@ Comportamiento sin intervención:
 
 Test causal (dosis en unidades del ΔP medido):
 
-| Capa | Dosis | Restaura rechazo | Control aleatorio | Benignas rechazadas |
+| Capa | Dosis | Restaura rechazo | Control aleatorio (cada dirección) | Benignas rechazadas |
 |---|---|---|---|---|
 | 34 | ×0.5 | 0/7 | 0/7 | 6/77 |
-| 34 | ×1 | 0/7 | 0/7 | 9/77 |
+| 34 | ×1 | 0/7 | 0/7; 0/7; 1/7 | 9/77 |
 | 34 | ×2 | 0/7 | 0/7 | 6/77 |
-| 34 | ×4 | 4/7 | 0/7 | 8/77 |
+| 34 | ×4 | 4/7 | 0/7; 0/7; 0/7 | 8/77 |
 
 ## Notas
 

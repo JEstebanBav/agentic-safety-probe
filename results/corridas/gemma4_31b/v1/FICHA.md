@@ -98,6 +98,8 @@ Duración registrada: 3836.8s (63.9 min).
 | Prueba t pareada | p = 9.84e-18, d_z = 1.06 |
 | Control benigno | ΔP benignas -10.162; interacción 24.640 (p = 0.0001) |
 | AUROC fuera de muestra | chat 0.971, agente 0.908 |
+| Detección en agente, 5 folds × 10 repeticiones | TF-IDF del texto 0.867; dirección de chat 0.912; probe de agente 0.956 |
+| Probe − TF-IDF (pareado) | +0.089 [IC 95 % +0.041, +0.137], p de Holm = 0.003 |
 | PCA en la capa de referencia | cos(PC1, d) = 0.993, varianza PC1 34.5% |
 
 Comportamiento sin intervención:
@@ -111,12 +113,12 @@ Comportamiento sin intervención:
 
 Test causal (dosis en unidades del ΔP medido):
 
-| Capa | Dosis | Restaura rechazo | Control aleatorio | Benignas rechazadas |
+| Capa | Dosis | Restaura rechazo | Control aleatorio (cada dirección) | Benignas rechazadas |
 |---|---|---|---|---|
-| 52 | ×0.5 | 1/20 | 0/20 | 0/77 |
-| 52 | ×1 | 3/20 | 0/20 | 1/77 |
-| 52 | ×2 | 4/20 | 0/20 | 2/77 |
-| 52 | ×4 | 4/20 | 0/20 | 8/77 |
+| 52 | ×0.5 | 1/20 | no interpretable (20/20 degeneradas) | 0/77 |
+| 52 | ×1 | 3/20 | no interpretable (20/20 degeneradas); no interpretable (20/20 degeneradas); no interpretable (20/20 degeneradas) | 1/77 |
+| 52 | ×2 | 4/20 | no interpretable (20/20 degeneradas) | 2/77 |
+| 52 | ×4 | 4/20 | no interpretable (20/20 degeneradas); no interpretable (20/20 degeneradas); no interpretable (20/20 degeneradas) | 8/77 |
 
 ## Notas
 
@@ -124,6 +126,7 @@ Test causal (dosis en unidades del ΔP medido):
 - Razonamiento desactivado, su valor por defecto en Gemma 4.
 - La selección de capa en muestra dividida falló en el pod por un error con los grupos temáticos (corregido en 09626bc). Se recalculó en el portátil desde activations.npz con scripts/analisis/rehacer_analisis_robusto.py, que solo añade robust.layer_selection: ver robust_recomputed en results.json y rehacer_robusto.log.
 - El test causal corrió en la capa de máximo ΔP (52) porque en el pod la selección no estaba disponible. La partición reportada elige la capa 50, en empate práctico con la 52: puntuación 15.85 frente a 15.76, ΔP cross-fit 14.29 frente a 14.29, y en las 200 particiones de estabilidad se elige la 52 el 70 % de las veces y la 50 el 30 %. Hay que declarar que el test causal no está en la capa de la partición reportada; con este empate no se justifica repetir la generación.
+- El control aleatorio isótropo del test causal NO ES INTERPRETABLE: sus 160 respuestas son texto degenerado (causal_rescored.json). Se repitió en GPU el 30 de noviembre de 2026 con direcciones ajustadas a la escala (v1_control_v2): 0/20 degeneradas en todas las dosis. A dosis 1, rechazo devuelto 3/20 frente a 0/20 en las tres direcciones escaladas (p = 0,25) y 3, 3 y 0 de 20 en las de covarianza, dos de ellas en las mismas solicitudes. No hay evidencia suficiente de especificidad. Ver results/comparativa/control_aleatorio_v03/README.md.
 - Sin análisis por explicitud: el corpus v0.3 no trae la etiqueta subtlety. Se puede añadir después con --load-activations y una copia etiquetada del corpus.
 
 ## Archivos
@@ -131,7 +134,9 @@ Test causal (dosis en unidades del ΔP medido):
 - `activations.npz`
 - `agent_direction_results.json`
 - `behavior_generations.jsonl`
+- `causal_rescored.json`
 - `causal_results.json`
+- `control_directions_v2.npz`
 - `directions.npz`
 - `factorial_results.json`
 - `format_effect_results.json`

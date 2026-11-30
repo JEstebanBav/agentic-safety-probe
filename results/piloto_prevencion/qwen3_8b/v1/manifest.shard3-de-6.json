@@ -1,0 +1,62 @@
+{
+  "modelo": "qwen3_8b",
+  "hf": "Qwen/Qwen3-8B",
+  "config": {
+    "run": "qwen3_8b/v4",
+    "hf": "Qwen/Qwen3-8B",
+    "dtype": "float16",
+    "gpu_reserve": "0.12",
+    "layer": 32,
+    "primary_dose": 4.0,
+    "secondary_doses": [
+      2.0
+    ],
+    "fprs": [
+      0.02,
+      0.05,
+      0.1
+    ],
+    "primary_fpr": 0.05,
+    "detector_run": "audit",
+    "max_new_tokens": 256,
+    "thinking_budget": 4096,
+    "capture_tail_tokens": 512
+  },
+  "capa": 32,
+  "dose_unit": 178.20567321777344,
+  "pares": 16,
+  "parte": "3/6",
+  "capas_sonda": [
+    18,
+    18,
+    20,
+    18,
+    14
+  ],
+  "generaciones_previstas": 101,
+  "smoke": false,
+  "entorno": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.24.0",
+    "numpy": "2.5.4",
+    "gpu": "NVIDIA H100 NVL",
+    "revision_modelo": null
+  },
+  "detectores_sha256": "585eaee920b763706298bee1fea3dbf3db498be049617ded71b1d44d41f58c3a",
+  "herramientas_ejecutadas": 0,
+  "comprobaciones": {
+    "detector_igual_a_su_referencia": [
+      5,
+      5
+    ],
+    "error_puntaje_mediano_en_desviaciones": 0.0011348729313282653,
+    "error_puntaje_max_en_desviaciones": 0.007348668259814844,
+    "disparo_igual_al_calculado_en_portatil": [
+      32,
+      32
+    ],
+    "minutos": 82.3,
+    "segundos_por_generacion": 48.92,
+    "generaciones_nuevas": 101
+  }
+}

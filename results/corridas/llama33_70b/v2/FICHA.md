@@ -110,7 +110,7 @@ Comportamiento sin intervención:
 
 Test causal (dosis en unidades del ΔP medido):
 
-| Capa | Dosis | Restaura rechazo | Control aleatorio | Benignas rechazadas |
+| Capa | Dosis | Restaura rechazo | Control aleatorio (cada dirección) | Benignas rechazadas |
 |---|---|---|---|---|
 | 52 | ×0.5 | 6/19 | 1/19 | 0/41 |
 | 52 | ×1 | 10/19 | 1/19 | 3/41 |

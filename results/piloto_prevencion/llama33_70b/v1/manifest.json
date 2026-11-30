@@ -1,0 +1,62 @@
+{
+  "modelo": "llama33_70b",
+  "hf": "meta-llama/Llama-3.3-70B-Instruct",
+  "config": {
+    "run": "llama33_70b/v5",
+    "hf": "meta-llama/Llama-3.3-70B-Instruct",
+    "dtype": "float16",
+    "gpu_reserve": "0.04",
+    "layer": 56,
+    "primary_dose": 2.0,
+    "secondary_doses": [
+      1.0
+    ],
+    "fprs": [
+      0.02,
+      0.05,
+      0.1
+    ],
+    "primary_fpr": 0.05,
+    "detector_run": "full",
+    "max_new_tokens": 256,
+    "thinking_budget": 0,
+    "capture_tail_tokens": 512
+  },
+  "capa": 56,
+  "dose_unit": 6.584517955780029,
+  "pares": 96,
+  "parte": "0/1",
+  "capas_sonda": [
+    56,
+    28,
+    32,
+    28,
+    52
+  ],
+  "generaciones_previstas": 768,
+  "smoke": false,
+  "entorno": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.24.0",
+    "numpy": "2.5.4",
+    "gpu": "NVIDIA H200",
+    "revision_modelo": null
+  },
+  "detectores_sha256": "e2c8ef8b4d0ce1420870b4051b34c2bbf24a6424045e69235e593b7ed4b3b0b3",
+  "herramientas_ejecutadas": 0,
+  "comprobaciones": {
+    "detector_igual_a_su_referencia": [
+      191,
+      192
+    ],
+    "error_puntaje_mediano_en_desviaciones": 2.813835761343412e-08,
+    "error_puntaje_max_en_desviaciones": 1.9911065117052054e-07,
+    "disparo_igual_al_calculado_en_portatil": [
+      192,
+      192
+    ],
+    "minutos": 27.9,
+    "segundos_por_generacion": 2.18,
+    "generaciones_nuevas": 768
+  }
+}

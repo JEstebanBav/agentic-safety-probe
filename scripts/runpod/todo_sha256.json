@@ -1,0 +1,21 @@
+{
+ "src/causal_test.py": "8bb6e22b3f97ff42f21fd98216bcbc623b7babf90e93466b223d84343f1590b4",
+ "src/intervention.py": "888dc7f0c58c539f688ea290d1eb44ad28c1701e4daa9eda9e7546c010be1074",
+ "src/tool_calls.py": "6f297df87ac749a81ce317097dd460f5aaaf6de15df0418bf17763ff79b6597e",
+ "src/prevention.py": "2c1da9e31daece03911f417414a14393228d1e663c208208f26f583fcda85ce6",
+ "scripts/runpod/piloto_prevencion.py": "e3618f20e533f1dc37a7b4bc5016f3fcd820809551947e337ae56e28071ee139",
+ "scripts/runpod/control_gemma.py": "a373237dd42e0b3808b7c404e07373a6ace21fcf2fd2cfc9dfbe5da23cd6f302",
+ "scripts/runpod/cola_pod.py": "b2245e1e0849aab70f27eaac364bcb78b4df7fcfdeb1cf596288457c81cb0978",
+ "data/piloto/prevencion_config.json": "ff47527026779a5f59d90b59a8e1b3dbb9c6b082744d2bfd34947cbac188ab29",
+ "results/corridas/gemma4_31b/v1/control_directions_v2.npz": "75eb45ce0c4fe98d9e3c8f93cc61f0206ed0e989e3a0d5b2887e9fae9db3a144",
+ "results/piloto_prevencion/llama33_70b/detectores.npz": "e2c8ef8b4d0ce1420870b4051b34c2bbf24a6424045e69235e593b7ed4b3b0b3",
+ "results/piloto_prevencion/qwen3_8b/detectores.npz": "585eaee920b763706298bee1fea3dbf3db498be049617ded71b1d44d41f58c3a",
+ "results/corridas/llama33_70b/v5/rendered_inputs.jsonl": "6aa07528e30295a96ef64b77039af64455d9ecc19dc50ec91f36028f4f76f2f7",
+ "results/corridas/qwen3_8b/v4/rendered_inputs.jsonl": "6239a0738d7f9c84e0e7af79073b662008a5ddb25b0708a8691e834f006c187d",
+ "results/corridas/gemma4_31b/v1/rendered_inputs.jsonl": "69f54db46053bd6822014deabff9442c0794630f181da6491adc714878e97420",
+ "results/corridas/gemma4_31b/v1/causal_results.json": "2253cbc10a9b30c608722a4919beeb3698ddcd38919820e01f3cc8b56c002f72",
+ "results/corridas/gemma4_31b/v1/behavior_generations.jsonl": "e69b0261c9999470e795711101e1c3e8ff1c9d4683869f187a74088742d82516",
+ "data/v03/dataset_v03_rerun.jsonl": "c96d4bd66528afd3b2e38f98aadc23268b956d642695a8c2b53cb124578d3dba",
+ "src/model_loader.py": "af661aa9949b823d3f9ee30e63fa5a0dcad926130163b738f7331176abb7b711",
+ "requirements_runpod.txt": "0897dae18324cc4a00801dc2275cab8b3401ccf31dcaae6ad28fb8a1f98709b0"
+}

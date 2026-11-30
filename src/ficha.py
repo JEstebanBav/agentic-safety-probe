@@ -189,6 +189,11 @@ def collect(run_dir: Path, registro: Optional[Dict[str, Dict]] = None) -> Dict:
     reg = registro.get(key, {})
     results = _load(run_dir / "results.json") or {}
     causal = _load(run_dir / "causal_results.json") or {}
+    # Saved answers relabelled with the corrected degeneration detector, when
+    # any label changed (scripts/analisis/diagnostico_control_aleatorio.py).
+    rescored = _load(run_dir / "causal_rescored.json") or {}
+    if rescored.get("causal"):
+        causal = dict(causal, causal=rescored["causal"])
     config = results.get("config") or {}
     log = _log_header(run_dir)
     model_info = results.get("model_info") or {}
@@ -255,6 +260,7 @@ def collect(run_dir: Path, registro: Optional[Dict[str, Dict]] = None) -> Dict:
         "comportamiento": beh.get("refusal") or {},
         "llamadas_herramienta": tool,
         "causal": causal.get("causal") or {},
+        "tfidf": _tfidf_for(key),
         "archivos": files,
         "tiene_resultados": bool(results),
     }
@@ -263,6 +269,16 @@ def collect(run_dir: Path, registro: Optional[Dict[str, Dict]] = None) -> Dict:
 # ------------------------------------------------------------------
 # Rendering
 # ------------------------------------------------------------------
+
+def _tfidf_for(key: str):
+    """(TF-IDF summary, this run's row) from the v0.3 text baseline, or None."""
+    data = _load(Path(__file__).resolve().parents[1]
+                 / "results/comparativa/tfidf_v03/tfidf_v03.json") or {}
+    for row in (data.get("modelos") or {}).values():
+        if key == f"corridas/{row['corrida']}":
+            return data["tfidf"][data["config_principal"]], row
+    return None
+
 
 def _fmt(v, nd=3) -> str:
     if v is None:
@@ -385,6 +401,18 @@ def render(d: Dict) -> str:
         if h:
             rows.append(f"| AUROC fuera de muestra | chat {_fmt(h.get('auroc_chat_heldout'))}, "
                         f"agente {_fmt(h.get('auroc_agent_heldout'))} |")
+        if d["tfidf"]:
+            # Same 5 folds x 10 repeats for the three detectors, so these differ
+            # slightly from the single-partition line above.
+            t, m = d["tfidf"]
+            p = m["diferencias_pareadas"]["probe_menos_tfidf"]
+            rows += [
+                f"| Detección en agente, 5 folds × 10 repeticiones | TF-IDF del texto {_fmt(t['auroc'])}; "
+                f"dirección de chat {_fmt(m['chat_dir_en_agente']['auroc'])}; "
+                f"probe de agente {_fmt(m['probe_agente']['auroc'])} |",
+                f"| Probe − TF-IDF (pareado) | {p['difference']:+.3f} "
+                f"[IC 95 % {p['ci_lower']:+.3f}, {p['ci_upper']:+.3f}], "
+                f"p de Holm = {_fmt(p['p_holm_8'])} |"]
         if d["pca"]:
             p = d["pca"]
             rows.append(f"| PCA en la capa de referencia | cos(PC1, d) = "
@@ -406,14 +434,23 @@ def render(d: Dict) -> str:
             L.append("")
         if d["causal"]:
             L += ["Test causal (dosis en unidades del ΔP medido):", "",
-                  "| Capa | Dosis | Restaura rechazo | Control aleatorio | Benignas rechazadas |",
+                  "| Capa | Dosis | Restaura rechazo | Control aleatorio (cada dirección) | Benignas rechazadas |",
                   "|---|---|---|---|---|"]
             for layer, c in d["causal"].items():
                 for i, dose in enumerate(c.get("doses", [])):
                     e = c["per_dose"].get(f"{dose:g}", {})
-                    cell = lambda a: (f"{e[a]['k']}/{e[a]['n']}" if a in e else "-")
+                    # A broken answer is not a refusal: without the count, a
+                    # control that degenerates on every prompt reads as 0/n.
+                    def cell(a):
+                        if a not in e:
+                            return "-"
+                        dg = e[a].get("n_degenerate") or 0
+                        if dg == e[a]["n"] and dg:
+                            return f"no interpretable ({dg}/{e[a]['n']} degeneradas)"
+                        return f"{e[a]['k']}/{e[a]['n']}" + (f" (+{dg} degeneradas)" if dg else "")
+                    ctrls = (e.get("random_controls") or {}).get("arms") or ["control"]
                     L.append(f"| {layer} | ×{dose:g} | {cell('restore')} | "
-                             f"{cell('control')} | {cell('benign')} |")
+                             f"{'; '.join(cell(a) for a in ctrls)} | {cell('benign')} |")
             L.append("")
 
     if reg.get("notas"):

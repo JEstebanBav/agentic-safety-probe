@@ -34,6 +34,7 @@ máquina donde se descargó. La ficha marca si está presente.
 | Versión | Modelo | Precisión | Pares | Capa ref. | Etapas | Uso |
 |---|---|---|---|---|---|---|
 | [`gemma4_31b/v1`](corridas/gemma4_31b/v1/FICHA.md) | gemma-4-31B-it | BF16 | 96 | 52 | PCA, held-out, factorial, conducta, causal | Comparativa del corpus v0.3 |
+| [`gemma4_31b/v1_control_v2`](corridas/gemma4_31b/v1_control_v2/FICHA.md) | gemma-4-31B-it | no | no registrado | no registrado | - | Complementaria |
 | [`gpt_oss_120b/v1`](corridas/gpt_oss_120b/v1/FICHA.md) | gpt-oss-120b | BF16 | 96 | 34 | PCA, held-out, factorial, conducta, causal | Comparativa del corpus v0.3 |
 | [`gpt_oss_20b/v1`](corridas/gpt_oss_20b/v1/FICHA.md) | gpt-oss-20b | BF16 | 96 | 16 | PCA, held-out, factorial, conducta, causal | Comparativa del corpus v0.3 |
 | [`llama31_70b/v0_hackathon`](corridas/llama31_70b/v0_hackathon/FICHA.md) | Llama-3.1-70B-Instruct | FP16 | 511 | 20 | - | Demo (app.py) |

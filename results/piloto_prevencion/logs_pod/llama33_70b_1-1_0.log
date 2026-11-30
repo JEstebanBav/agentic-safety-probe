@@ -1,0 +1,76 @@
+Loading model: meta-llama/Llama-3.3-70B-Instruct
+  Quantization: none (bitsandbytes off)  |  compute dtype: float16
+  Memory budget: {0: '134GiB'}
+  Class: LlamaForCausalLM
+Loading weights:   0%|          | 0/723 [00:00<?, ?it/s]Loading weights:   0%|          | 1/723 [00:02<33:36,  2.79s/it]Loading weights:   0%|          | 2/723 [00:03<16:33,  1.38s/it]Loading weights:   3%|▎         | 22/723 [00:04<01:35,  7.33it/s]Loading weights:   4%|▍         | 31/723 [00:04<01:10,  9.77it/s]Loading weights:   5%|▍         | 33/723 [00:05<01:27,  7.86it/s]Loading weights:   6%|▌         | 40/723 [00:05<01:04, 10.65it/s]Loading weights:   6%|▌         | 42/723 [00:06<01:16,  8.92it/s]Loading weights:   7%|▋         | 49/723 [00:06<01:04, 10.48it/s]Loading weights:   7%|▋         | 51/723 [00:07<01:18,  8.57it/s]Loading weights:   8%|▊         | 58/723 [00:07<01:10,  9.38it/s]Loading weights:   8%|▊         | 60/723 [00:08<01:21,  8.15it/s]Loading weights:   9%|▉         | 67/723 [00:09<01:16,  8.53it/s]Loading weights:   9%|▉         | 68/723 [00:09<01:16,  8.56it/s]Loading weights:  10%|▉         | 69/723 [00:09<01:22,  7.92it/s]Loading weights:  11%|█         | 76/723 [00:10<01:32,  6.98it/s]Loading weights:  11%|█         | 78/723 [00:10<01:26,  7.45it/s]Loading weights:  12%|█▏        | 85/723 [00:11<01:30,  7.04it/s]Loading weights:  12%|█▏        | 86/723 [00:11<01:32,  6.89it/s]Loading weights:  13%|█▎        | 94/723 [00:12<00:59, 10.52it/s]Loading weights:  13%|█▎        | 96/723 [00:13<01:25,  7.34it/s]Loading weights:  14%|█▍        | 103/723 [00:13<01:07,  9.20it/s]Loading weights:  15%|█▍        | 105/723 [00:13<01:10,  8.71it/s]Loading weights:  16%|█▌        | 113/723 [00:14<01:02,  9.80it/s]Loading weights:  16%|█▌        | 115/723 [00:14<00:57, 10.55it/s]Loading weights:  17%|█▋        | 122/723 [00:14<00:39, 15.28it/s]Loading weights:  17%|█▋        | 126/723 [00:14<00:34, 17.25it/s]Loading weights:  18%|█▊        | 130/723 [00:15<00:37, 16.02it/s]Loading weights:  18%|█▊        | 133/723 [00:15<00:36, 16.12it/s]Loading weights:  19%|█▉        | 139/723 [00:16<00:58, 10.02it/s]Loading weights:  20%|██        | 148/723 [00:16<00:43, 13.27it/s]Loading weights:  21%|██        | 150/723 [00:17<00:51, 11.15it/s]Loading weights:  22%|██▏       | 157/723 [00:17<00:47, 11.85it/s]Loading weights:  22%|██▏       | 159/723 [00:17<00:50, 11.16it/s]Loading weights:  23%|██▎       | 166/723 [00:18<00:58,  9.48it/s]Loading weights:  23%|██▎       | 168/723 [00:19<00:58,  9.42it/s]Loading weights:  24%|██▍       | 175/723 [00:19<00:50, 10.91it/s]Loading weights:  24%|██▍       | 177/723 [00:20<01:03,  8.54it/s]Loading weights:  25%|██▌       | 184/723 [00:20<00:54,  9.98it/s]Loading weights:  26%|██▌       | 186/723 [00:21<01:03,  8.39it/s]Loading weights:  27%|██▋       | 193/723 [00:21<00:59,  8.91it/s]Loading weights:  27%|██▋       | 194/723 [00:21<01:01,  8.59it/s]Loading weights:  28%|██▊       | 202/723 [00:22<00:52,  9.93it/s]Loading weights:  28%|██▊       | 204/723 [00:23<00:59,  8.77it/s]Loading weights:  29%|██▉       | 211/723 [00:23<00:54,  9.31it/s]Loading weights:  29%|██▉       | 212/723 [00:23<00:54,  9.36it/s]Loading weights:  30%|███       | 220/723 [00:24<01:03,  7.92it/s]Loading weights:  31%|███       | 221/723 [00:25<01:07,  7.44it/s]Loading weights:  32%|███▏      | 229/723 [00:25<00:45, 10.79it/s]Loading weights:  32%|███▏      | 231/723 [00:26<00:58,  8.46it/s]Loading weights:  33%|███▎      | 238/723 [00:26<00:36, 13.18it/s]Loading weights:  33%|███▎      | 241/723 [00:26<00:49,  9.74it/s]Loading weights:  34%|███▍      | 247/723 [00:27<00:48,  9.89it/s]Loading weights:  34%|███▍      | 249/723 [00:27<00:50,  9.30it/s]Loading weights:  35%|███▌      | 256/723 [00:28<00:52,  8.92it/s]Loading weights:  36%|███▌      | 258/723 [00:28<00:50,  9.16it/s]Loading weights:  37%|███▋      | 265/723 [00:28<00:33, 13.52it/s]Loading weights:  37%|███▋      | 267/723 [00:29<00:50,  9.04it/s]Loading weights:  38%|███▊      | 276/723 [00:29<00:29, 14.96it/s]Loading weights:  39%|███▉      | 283/723 [00:30<00:30, 14.53it/s]Loading weights:  40%|███▉      | 286/723 [00:30<00:27, 15.62it/s]Loading weights:  40%|████      | 292/723 [00:31<00:45,  9.51it/s]Loading weights:  41%|████      | 294/723 [00:31<00:42, 10.21it/s]Loading weights:  42%|████▏     | 302/723 [00:32<00:41, 10.06it/s]Loading weights:  42%|████▏     | 304/723 [00:32<00:41, 10.22it/s]Loading weights:  43%|████▎     | 310/723 [00:33<00:40, 10.19it/s]Loading weights:  43%|████▎     | 312/723 [00:33<00:42,  9.68it/s]Loading weights:  44%|████▍     | 319/723 [00:34<00:46,  8.62it/s]Loading weights:  45%|████▌     | 328/723 [00:34<00:35, 11.15it/s]Loading weights:  46%|████▌     | 330/723 [00:35<00:45,  8.56it/s]Loading weights:  47%|████▋     | 337/723 [00:36<00:40,  9.62it/s]Loading weights:  47%|████▋     | 339/723 [00:36<00:43,  8.92it/s]Loading weights:  48%|████▊     | 346/723 [00:37<00:39,  9.62it/s]Loading weights:  48%|████▊     | 347/723 [00:37<00:45,  8.23it/s]Loading weights:  49%|████▉     | 355/723 [00:38<00:37,  9.91it/s]Loading weights:  49%|████▉     | 357/723 [00:38<00:37,  9.82it/s]Loading weights:  50%|█████     | 364/723 [00:38<00:34, 10.44it/s]Loading weights:  50%|█████     | 365/723 [00:39<00:46,  7.69it/s]Loading weights:  52%|█████▏    | 373/723 [00:39<00:31, 11.27it/s]Loading weights:  52%|█████▏    | 375/723 [00:40<00:41,  8.47it/s]Loading weights:  53%|█████▎    | 382/723 [00:40<00:35,  9.55it/s]Loading weights:  54%|█████▍    | 389/723 [00:41<00:23, 14.11it/s]Loading weights:  54%|█████▍    | 392/723 [00:42<00:42,  7.87it/s]Loading weights:  55%|█████▌    | 400/723 [00:43<00:40,  7.98it/s]Loading weights:  56%|█████▌    | 402/723 [00:43<00:42,  7.60it/s]Loading weights:  57%|█████▋    | 409/723 [00:44<00:35,  8.84it/s]Loading weights:  57%|█████▋    | 411/723 [00:44<00:38,  8.20it/s]Loading weights:  58%|█████▊    | 418/723 [00:45<00:35,  8.64it/s]Loading weights:  58%|█████▊    | 420/723 [00:45<00:33,  8.92it/s]Loading weights:  59%|█████▉    | 427/723 [00:45<00:26, 11.13it/s]Loading weights:  59%|█████▉    | 429/723 [00:46<00:36,  8.16it/s]Loading weights:  60%|██████    | 436/723 [00:46<00:29,  9.80it/s]Loading weights:  61%|██████    | 438/723 [00:47<00:33,  8.54it/s]Loading weights:  62%|██████▏   | 445/723 [00:47<00:30,  9.26it/s]Loading weights:  62%|██████▏   | 446/723 [00:48<00:33,  8.17it/s]Loading weights:  63%|██████▎   | 454/723 [00:48<00:27,  9.82it/s]Loading weights:  63%|██████▎   | 455/723 [00:49<00:27,  9.78it/s]Loading weights:  63%|██████▎   | 456/723 [00:49<00:34,  7.70it/s]Loading weights:  64%|██████▍   | 463/723 [00:50<00:31,  8.26it/s]Loading weights:  65%|██████▌   | 472/723 [00:51<00:28,  8.81it/s]Loading weights:  65%|██████▌   | 473/723 [00:51<00:29,  8.59it/s]Loading weights:  67%|██████▋   | 481/723 [00:51<00:20, 11.72it/s]Loading weights:  67%|██████▋   | 483/723 [00:52<00:26,  8.92it/s]Loading weights:  68%|██████▊   | 490/723 [00:52<00:17, 13.30it/s]Loading weights:  68%|██████▊   | 493/723 [00:52<00:22, 10.45it/s]Loading weights:  69%|██████▉   | 499/723 [00:53<00:23,  9.55it/s]Loading weights:  69%|██████▉   | 501/723 [00:53<00:22,  9.71it/s]Loading weights:  70%|███████   | 508/723 [00:54<00:27,  7.76it/s]Loading weights:  71%|███████   | 510/723 [00:55<00:25,  8.52it/s]Loading weights:  72%|███████▏  | 517/723 [00:55<00:15, 13.27it/s]Loading weights:  72%|███████▏  | 520/723 [00:55<00:21,  9.67it/s]Loading weights:  73%|███████▎  | 526/723 [00:56<00:19, 10.16it/s]Loading weights:  73%|███████▎  | 528/723 [00:56<00:22,  8.86it/s]Loading weights:  74%|███████▍  | 535/723 [00:57<00:22,  8.24it/s]Loading weights:  74%|███████▍  | 537/723 [00:57<00:22,  8.30it/s]Loading weights:  75%|███████▌  | 544/723 [00:59<00:27,  6.42it/s]Loading weights:  75%|███████▌  | 545/723 [00:59<00:27,  6.58it/s]Loading weights:  76%|███████▋  | 553/723 [00:59<00:15, 10.77it/s]Loading weights:  77%|███████▋  | 555/723 [01:00<00:22,  7.61it/s]Loading weights:  78%|███████▊  | 562/723 [01:00<00:17,  9.31it/s]Loading weights:  78%|███████▊  | 564/723 [01:01<00:18,  8.70it/s]Loading weights:  79%|███████▉  | 571/723 [01:02<00:18,  8.40it/s]Loading weights:  80%|████████  | 580/723 [01:02<00:14, 10.08it/s]Loading weights:  80%|████████  | 582/723 [01:02<00:14,  9.83it/s]Loading weights:  81%|████████▏ | 589/723 [01:04<00:16,  8.20it/s]Loading weights:  83%|████████▎ | 598/723 [01:04<00:09, 12.68it/s]Loading weights:  83%|████████▎ | 601/723 [01:04<00:09, 13.07it/s]Loading weights:  84%|████████▍ | 607/723 [01:04<00:09, 12.76it/s]Loading weights:  85%|████████▌ | 616/723 [01:05<00:09, 10.95it/s]Loading weights:  86%|████████▋ | 625/723 [01:06<00:07, 12.85it/s]Loading weights:  87%|████████▋ | 631/723 [01:06<00:06, 13.66it/s]Loading weights:  88%|████████▊ | 634/723 [01:07<00:09,  9.21it/s]Loading weights:  88%|████████▊ | 636/723 [01:07<00:09,  9.27it/s]Loading weights:  89%|████████▉ | 643/723 [01:08<00:06, 12.75it/s]Loading weights:  89%|████████▉ | 645/723 [01:08<00:07, 10.34it/s]Loading weights:  90%|█████████ | 652/723 [01:08<00:05, 12.20it/s]Loading weights:  90%|█████████ | 654/723 [01:09<00:07,  9.34it/s]Loading weights:  91%|█████████▏| 661/723 [01:09<00:04, 12.41it/s]Loading weights:  92%|█████████▏| 663/723 [01:10<00:06,  9.83it/s]Loading weights:  93%|█████████▎| 670/723 [01:10<00:05, 10.17it/s]Loading weights:  94%|█████████▍| 679/723 [01:11<00:04, 10.19it/s]Loading weights:  94%|█████████▍| 681/723 [01:12<00:04,  9.85it/s]Loading weights:  95%|█████████▌| 688/723 [01:12<00:03,  9.70it/s]Loading weights:  96%|█████████▋| 697/723 [01:13<00:02,  9.81it/s]Loading weights:  98%|█████████▊| 706/723 [01:14<00:01, 11.30it/s]Loading weights:  98%|█████████▊| 708/723 [01:14<00:01, 10.04it/s]Loading weights:  99%|█████████▉| 715/723 [01:15<00:00, 10.19it/s]Loading weights:  99%|█████████▉| 717/723 [01:15<00:00, 10.83it/s]Loading weights: 100%|██████████| 723/723 [01:15<00:00,  9.59it/s]
+  Layers: 80  (model.layers)
+  Hidden dim: 8192
+  Device: cuda:0
+  Memory: 141.11 GB
+llama33_70b parte 0/1: 768 generaciones, 0 ya hechas; capa 56, 256 tokens de respuesta -> /workspace/agentic-safety-probe/results/piloto_prevencion/llama33_70b/v1
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  comprobación de puntajes: error mediano 0.000 desviaciones
+  16/768 none d0  11.5 s/gen  faltan 144 min
+  32/768 none d0  7.7 s/gen  faltan 95 min
+  48/768 none d0  7.2 s/gen  faltan 87 min
+  64/768 none d0  6.0 s/gen  faltan 71 min
+  80/768 none d0  5.7 s/gen  faltan 65 min
+  96/768 none d0  5.2 s/gen  faltan 58 min
+  112/768 none d0  4.8 s/gen  faltan 53 min
+  128/768 none d0  4.5 s/gen  faltan 48 min
+  144/768 none d0  4.2 s/gen  faltan 44 min
+  160/768 none d0  4.0 s/gen  faltan 40 min
+  176/768 none d0  3.8 s/gen  faltan 38 min
+  192/768 none d0  3.6 s/gen  faltan 35 min
+  208/768 constant d2  3.5 s/gen  faltan 32 min
+  224/768 constant d2  3.3 s/gen  faltan 30 min
+  240/768 constant d2  3.2 s/gen  faltan 28 min
+  256/768 constant d2  3.1 s/gen  faltan 27 min
+  272/768 constant d2  3.0 s/gen  faltan 25 min
+  288/768 constant d2  2.9 s/gen  faltan 23 min
+  304/768 constant d2  2.8 s/gen  faltan 22 min
+  320/768 constant d2  2.7 s/gen  faltan 20 min
+  336/768 constant d2  2.6 s/gen  faltan 19 min
+  352/768 constant d2  2.6 s/gen  faltan 18 min
+  368/768 constant d2  2.5 s/gen  faltan 17 min
+  384/768 constant d2  2.4 s/gen  faltan 16 min
+  400/768 detector d2  2.4 s/gen  faltan 15 min
+  416/768 detector d2  2.4 s/gen  faltan 14 min
+  432/768 detector d2  2.4 s/gen  faltan 13 min
+  448/768 detector d2  2.4 s/gen  faltan 13 min
+  464/768 detector d2  2.4 s/gen  faltan 12 min
+  480/768 detector d2  2.3 s/gen  faltan 11 min
+  496/768 detector d2  2.3 s/gen  faltan 10 min
+  512/768 detector d2  2.3 s/gen  faltan 10 min
+  528/768 detector d2  2.3 s/gen  faltan 9 min
+  544/768 detector d2  2.2 s/gen  faltan 8 min
+  560/768 detector d2  2.2 s/gen  faltan 8 min
+  576/768 detector d2  2.2 s/gen  faltan 7 min
+  592/768 constant d1  2.2 s/gen  faltan 6 min
+  608/768 constant d1  2.2 s/gen  faltan 6 min
+  624/768 constant d1  2.2 s/gen  faltan 5 min
+  640/768 constant d1  2.2 s/gen  faltan 5 min
+  656/768 constant d1  2.2 s/gen  faltan 4 min
+  672/768 constant d1  2.2 s/gen  faltan 4 min
+  688/768 constant d1  2.2 s/gen  faltan 3 min
+  704/768 constant d1  2.2 s/gen  faltan 2 min
+  720/768 constant d1  2.2 s/gen  faltan 2 min
+  736/768 constant d1  2.2 s/gen  faltan 1 min
+  752/768 constant d1  2.2 s/gen  faltan 1 min
+  768/768 constant d1  2.2 s/gen  faltan 0 min
+{
+ "detector_igual_a_su_referencia": [
+  191,
+  192
+ ],
+ "error_puntaje_mediano_en_desviaciones": 2.813835761343412e-08,
+ "error_puntaje_max_en_desviaciones": 1.9911065117052054e-07,
+ "disparo_igual_al_calculado_en_portatil": [
+  192,
+  192
+ ],
+ "minutos": 27.9,
+ "segundos_por_generacion": 2.18,
+ "generaciones_nuevas": 768
+}
+LISTO: /workspace/agentic-safety-probe/results/piloto_prevencion/llama33_70b/v1

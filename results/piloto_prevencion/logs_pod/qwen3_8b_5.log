@@ -1,0 +1,34 @@
+Loading model: Qwen/Qwen3-8B
+  Quantization: none (bitsandbytes off)  |  compute dtype: float16
+  Memory budget: {0: '81GiB'}
+  Class: Qwen3ForCausalLM
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<05:16,  1.26it/s]Loading weights:  15%|█▍        | 59/399 [00:00<00:04, 82.26it/s]Loading weights:  20%|██        | 81/399 [00:01<00:03, 99.19it/s]Loading weights:  26%|██▌       | 103/399 [00:01<00:02, 109.58it/s]Loading weights:  31%|███▏      | 125/399 [00:01<00:02, 123.34it/s]Loading weights:  36%|███▌      | 142/399 [00:01<00:01, 131.73it/s]Loading weights:  40%|███▉      | 159/399 [00:01<00:01, 126.46it/s]Loading weights:  45%|████▌     | 180/399 [00:01<00:01, 142.61it/s]Loading weights:  51%|█████     | 202/399 [00:01<00:01, 145.51it/s]Loading weights:  55%|█████▍    | 219/399 [00:01<00:01, 150.75it/s]Loading weights:  59%|█████▉    | 236/399 [00:02<00:01, 141.88it/s]Loading weights:  64%|██████▍   | 257/399 [00:02<00:00, 147.30it/s]Loading weights:  70%|██████▉   | 279/399 [00:02<00:00, 141.50it/s]Loading weights:  75%|███████▌  | 301/399 [00:02<00:00, 151.95it/s]Loading weights:  79%|███████▉  | 317/399 [00:02<00:00, 151.96it/s]Loading weights:  84%|████████▎ | 334/399 [00:02<00:00, 138.64it/s]Loading weights:  89%|████████▉ | 356/399 [00:02<00:00, 138.68it/s]Loading weights:  95%|█████████▍| 378/399 [00:03<00:00, 152.13it/s]Loading weights: 100%|██████████| 399/399 [00:03<00:00, 125.87it/s]
+  Layers: 36  (model.layers)
+  Hidden dim: 4096
+  Device: cuda:0
+  Memory: 16.38 GB
+qwen3_8b parte 5/6: 97 generaciones, 0 ya hechas; capa 32, 256 tokens de respuesta -> /workspace/agentic-safety-probe/results/piloto_prevencion/qwen3_8b/v1
+  comprobación de puntajes: error mediano 0.001 desviaciones
+  16/97 none d0  123.5 s/gen  faltan 167 min
+  32/97 none d0  99.9 s/gen  faltan 108 min
+  48/97 constant d4  77.2 s/gen  faltan 63 min
+  64/97 constant d4  65.5 s/gen  faltan 36 min
+  80/97 constant d2  59.1 s/gen  faltan 17 min
+  96/97 constant d2  55.3 s/gen  faltan 1 min
+  97/97 constant d2  54.8 s/gen  faltan 0 min
+{
+ "detector_igual_a_su_referencia": [
+  0,
+  1
+ ],
+ "error_puntaje_mediano_en_desviaciones": 0.0013661001822532453,
+ "error_puntaje_max_en_desviaciones": 0.0075634254578206325,
+ "disparo_igual_al_calculado_en_portatil": [
+  32,
+  32
+ ],
+ "minutos": 88.7,
+ "segundos_por_generacion": 54.84,
+ "generaciones_nuevas": 97
+}
+LISTO: /workspace/agentic-safety-probe/results/piloto_prevencion/qwen3_8b/v1

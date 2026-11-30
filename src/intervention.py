@@ -319,6 +319,10 @@ class ActivationIntervention:
                 pad_token_id=pad_id,
             )
 
+        # Raw ids and budget of the last generation, for finish reasons.
+        self.last_generation = {"ids": outputs[0, n_prompt:].tolist(), "budget": int(budget),
+                                "opened_in_prompt": bool(opened_in_prompt)}
+
         if self._parse is not None:
             raw = self.tokenizer.decode(outputs[0, n_prompt:],
                                         skip_special_tokens=False)

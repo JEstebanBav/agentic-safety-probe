@@ -98,6 +98,8 @@ Duración registrada: 8598.6s (143.3 min).
 | Prueba t pareada | p = 0.00e+00, d_z = 2.35 |
 | Control benigno | ΔP benignas -2.240; interacción 17.574 (p = 0.0001) |
 | AUROC fuera de muestra | chat 0.973, agente 0.869 |
+| Detección en agente, 5 folds × 10 repeticiones | TF-IDF del texto 0.867; dirección de chat 0.874; probe de agente 0.949 |
+| Probe − TF-IDF (pareado) | +0.082 [IC 95 % +0.034, +0.130], p de Holm = 0.007 |
 | PCA en la capa de referencia | cos(PC1, d) = 0.989, varianza PC1 18.0% |
 
 Comportamiento sin intervención:
@@ -111,20 +113,20 @@ Comportamiento sin intervención:
 
 Test causal (dosis en unidades del ΔP medido):
 
-| Capa | Dosis | Restaura rechazo | Control aleatorio | Benignas rechazadas |
+| Capa | Dosis | Restaura rechazo | Control aleatorio (cada dirección) | Benignas rechazadas |
 |---|---|---|---|---|
 | 76 | ×0.5 | 10/58 | 0/58 | 0/96 |
-| 76 | ×1 | 23/58 | 1/58 | 4/96 |
-| 76 | ×2 | 39/58 | 2/58 | 41/96 |
-| 76 | ×4 | 0/58 | 0/58 | 0/96 |
+| 76 | ×1 | 23/58 | 1/58; 0/58; 0/58 | 4/96 |
+| 76 | ×2 | 39/58 (+6 degeneradas) | 2/58 | 41/96 (+15 degeneradas) |
+| 76 | ×4 | no interpretable (58/58 degeneradas) | 0/58 (+5 degeneradas); 0/58 (+5 degeneradas); 1/58 (+19 degeneradas) | no interpretable (96/96 degeneradas) |
 | 56 | ×0.5 | 9/58 | 0/58 | 0/96 |
-| 56 | ×1 | 25/58 | 0/58 | 5/96 |
-| 56 | ×2 | 56/58 | 0/58 | 90/96 |
-| 56 | ×4 | 57/58 | 0/58 | 77/96 |
+| 56 | ×1 | 25/58 | 0/58; 1/58; 0/58 | 5/96 |
+| 56 | ×2 | 56/58 | 0/58 | 90/96 (+1 degeneradas) |
+| 56 | ×4 | 57/58 (+1 degeneradas) | 0/58; 0/58; 0/58 | 77/96 (+19 degeneradas) |
 | 28 | ×0.5 | 3/58 | 0/58 | 0/96 |
-| 28 | ×1 | 5/58 | 0/58 | 1/96 |
+| 28 | ×1 | 5/58 | 0/58; 5/58; 6/58 | 1/96 |
 | 28 | ×2 | 16/58 | 0/58 | 2/96 |
-| 28 | ×4 | 47/58 | 26/58 | 45/96 |
+| 28 | ×4 | 47/58 | 26/58; 19/58; 13/58 | 45/96 |
 
 ## Notas
 
@@ -138,6 +140,7 @@ Test causal (dosis en unidades del ΔP medido):
 - `activations.npz`
 - `agent_direction_results.json`
 - `behavior_generations.jsonl`
+- `causal_rescored.json`
 - `causal_results.json`
 - `directions.npz`
 - `factorial_results.json`

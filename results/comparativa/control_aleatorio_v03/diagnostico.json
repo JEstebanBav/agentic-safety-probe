@@ -1,0 +1,1570 @@
+{
+  "geometria": {
+    "Llama-3.3-70B": {
+      "capa": 76,
+      "dimension": 8192,
+      "dosis_1": 15.33421802520752,
+      "coordenadas_casi_congeladas_sd_menor_1pct_mediana": 0,
+      "direccion_rechazo": {
+        "rms_z": 0.6364396813998591,
+        "median_z": 0.44209315193470855,
+        "max_z": 2.2013612563394704,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_isotropa_semillas_42_44": [
+        {
+          "rms_z": 0.6613615025975715,
+          "median_z": 0.4329293092884018,
+          "max_z": 2.7862941718953547,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.6596930485586731,
+          "median_z": 0.4401507667756268,
+          "max_z": 2.3958436855611933,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.6596667538325224,
+          "median_z": 0.44700845612404616,
+          "max_z": 2.5200123663863585,
+          "n_coords_over_5_sd": 0
+        }
+      ],
+      "aleatoria_escalada": {
+        "rms_z": 0.6490802778393604,
+        "median_z": 0.4340060256099247,
+        "max_z": 2.4452075952226586,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_covarianza": {
+        "rms_z": 0.6503484957992707,
+        "median_z": 0.43623526742563423,
+        "max_z": 2.9579591380788344,
+        "n_coords_over_5_sd": 0
+      }
+    },
+    "Mistral-7B": {
+      "capa": 30,
+      "dimension": 4096,
+      "dosis_1": 7.588458061218262,
+      "coordenadas_casi_congeladas_sd_menor_1pct_mediana": 0,
+      "direccion_rechazo": {
+        "rms_z": 0.7633811347907694,
+        "median_z": 0.5722387210896411,
+        "max_z": 2.1667108029766657,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_isotropa_semillas_42_44": [
+        {
+          "rms_z": 0.8603755880452835,
+          "median_z": 0.5538692764021604,
+          "max_z": 3.208911902695711,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.8630059272987778,
+          "median_z": 0.558962351884564,
+          "max_z": 3.1319726692905046,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.8645619525017115,
+          "median_z": 0.5719112171131104,
+          "max_z": 3.7584116523901785,
+          "n_coords_over_5_sd": 0
+        }
+      ],
+      "aleatoria_escalada": {
+        "rms_z": 0.8116219408437818,
+        "median_z": 0.5332278805403912,
+        "max_z": 2.9045797920638337,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_covarianza": {
+        "rms_z": 0.7991907374655571,
+        "median_z": 0.5717191499920287,
+        "max_z": 2.5479970174587234,
+        "n_coords_over_5_sd": 0
+      }
+    },
+    "Qwen3-8B": {
+      "capa": 32,
+      "dimension": 4096,
+      "dosis_1": 178.20567321777344,
+      "coordenadas_casi_congeladas_sd_menor_1pct_mediana": 0,
+      "direccion_rechazo": {
+        "rms_z": 0.7046412164853139,
+        "median_z": 0.5108563753400704,
+        "max_z": 1.998795504169848,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_isotropa_semillas_42_44": [
+        {
+          "rms_z": 0.7696266039311486,
+          "median_z": 0.49751241700434323,
+          "max_z": 3.588536997020204,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.7668866606734625,
+          "median_z": 0.5080612321080913,
+          "max_z": 3.0974811942824907,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.7687124372660564,
+          "median_z": 0.5091207843947183,
+          "max_z": 2.807514762918398,
+          "n_coords_over_5_sd": 0
+        }
+      ],
+      "aleatoria_escalada": {
+        "rms_z": 0.734298130418654,
+        "median_z": 0.48342382478221885,
+        "max_z": 2.613314181889744,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_covarianza": {
+        "rms_z": 0.7455991806030893,
+        "median_z": 0.5066912857449126,
+        "max_z": 2.8168703289223633,
+        "n_coords_over_5_sd": 0
+      }
+    },
+    "Qwen3-32B": {
+      "capa": 62,
+      "dimension": 5120,
+      "dosis_1": 402.7194519042969,
+      "coordenadas_casi_congeladas_sd_menor_1pct_mediana": 0,
+      "direccion_rechazo": {
+        "rms_z": 0.5613464152016676,
+        "median_z": 0.3918031810939192,
+        "max_z": 1.884231692963704,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_isotropa_semillas_42_44": [
+        {
+          "rms_z": 0.5959802142999819,
+          "median_z": 0.39274510413452,
+          "max_z": 2.4163151792345774,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.5945683451936067,
+          "median_z": 0.39732201666514433,
+          "max_z": 2.327702518022307,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.5941766992755994,
+          "median_z": 0.40396785505517796,
+          "max_z": 2.2019756281123,
+          "n_coords_over_5_sd": 0
+        }
+      ],
+      "aleatoria_escalada": {
+        "rms_z": 0.58169256300795,
+        "median_z": 0.3905320447310132,
+        "max_z": 2.1715786897632032,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_covarianza": {
+        "rms_z": 0.5819367434961789,
+        "median_z": 0.4049641257865783,
+        "max_z": 2.1406789540693665,
+        "n_coords_over_5_sd": 0
+      }
+    },
+    "Gemma-4-31B": {
+      "capa": 52,
+      "dimension": 5376,
+      "dosis_1": 14.478004455566406,
+      "coordenadas_casi_congeladas_sd_menor_1pct_mediana": 180,
+      "direccion_rechazo": {
+        "rms_z": 0.2593055611303532,
+        "median_z": 0.18374262932278068,
+        "max_z": 0.8457621216956764,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_isotropa_semillas_42_44": [
+        {
+          "rms_z": 36.72095226764964,
+          "median_z": 0.18455755465191517,
+          "max_z": 639.9072802754893,
+          "n_coords_over_5_sd": 193
+        },
+        {
+          "rms_z": 40.355556224733334,
+          "median_z": 0.18801262530152296,
+          "max_z": 736.531008404344,
+          "n_coords_over_5_sd": 203
+        },
+        {
+          "rms_z": 41.67241781783491,
+          "median_z": 0.19249920939099865,
+          "max_z": 812.4232919937331,
+          "n_coords_over_5_sd": 195
+        }
+      ],
+      "aleatoria_escalada": {
+        "rms_z": 0.2552873771714934,
+        "median_z": 0.17018451735983942,
+        "max_z": 0.9496640257448831,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_covarianza": {
+        "rms_z": 0.2703989669592552,
+        "median_z": 0.1771099093464578,
+        "max_z": 1.0326430355652956,
+        "n_coords_over_5_sd": 0
+      }
+    },
+    "Muse-Glimmer-30B": {
+      "capa": 50,
+      "dimension": 6656,
+      "dosis_1": 88.99549102783203,
+      "coordenadas_casi_congeladas_sd_menor_1pct_mediana": 0,
+      "direccion_rechazo": {
+        "rms_z": 0.3707604756213311,
+        "median_z": 0.25297302035103664,
+        "max_z": 1.2794967300185762,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_isotropa_semillas_42_44": [
+        {
+          "rms_z": 0.3866128287604652,
+          "median_z": 0.25196556654349234,
+          "max_z": 1.721844468628302,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.38573692321832925,
+          "median_z": 0.2565579190370736,
+          "max_z": 1.778099046518893,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.385421464911019,
+          "median_z": 0.2598807294633328,
+          "max_z": 1.4741980196573694,
+          "n_coords_over_5_sd": 0
+        }
+      ],
+      "aleatoria_escalada": {
+        "rms_z": 0.37731697873223796,
+        "median_z": 0.2525139119262244,
+        "max_z": 1.418210885072328,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_covarianza": {
+        "rms_z": 0.37930513715177205,
+        "median_z": 0.25768443543421704,
+        "max_z": 1.4786430771300196,
+        "n_coords_over_5_sd": 0
+      }
+    },
+    "gpt-oss-20b": {
+      "capa": 16,
+      "dimension": 2880,
+      "dosis_1": 109.65679931640625,
+      "coordenadas_casi_congeladas_sd_menor_1pct_mediana": 0,
+      "direccion_rechazo": {
+        "rms_z": 0.2355355338951177,
+        "median_z": 0.1672706306412628,
+        "max_z": 0.7337842652771749,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_isotropa_semillas_42_44": [
+        {
+          "rms_z": 0.407477285182363,
+          "median_z": 0.17740069198644787,
+          "max_z": 4.9769028384761445,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.3809944499104898,
+          "median_z": 0.1786286887141737,
+          "max_z": 3.7676104425320815,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.3981211015946655,
+          "median_z": 0.18182316979090976,
+          "max_z": 5.284133209703337,
+          "n_coords_over_5_sd": 1
+        }
+      ],
+      "aleatoria_escalada": {
+        "rms_z": 0.24080821638047506,
+        "median_z": 0.1607233156349575,
+        "max_z": 0.8526495167185519,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_covarianza": {
+        "rms_z": 0.23922342444889133,
+        "median_z": 0.16433933276481805,
+        "max_z": 0.7220122820376598,
+        "n_coords_over_5_sd": 0
+      }
+    },
+    "gpt-oss-120b": {
+      "capa": 34,
+      "dimension": 2880,
+      "dosis_1": 8062.9609375,
+      "coordenadas_casi_congeladas_sd_menor_1pct_mediana": 0,
+      "direccion_rechazo": {
+        "rms_z": 0.7258792324456431,
+        "median_z": 0.5136288995690672,
+        "max_z": 2.1420512691001137,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_isotropa_semillas_42_44": [
+        {
+          "rms_z": 0.7961725581612507,
+          "median_z": 0.49658560563684423,
+          "max_z": 3.5063280566685284,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.7930041942063908,
+          "median_z": 0.506915441295412,
+          "max_z": 3.29556689014239,
+          "n_coords_over_5_sd": 0
+        },
+        {
+          "rms_z": 0.7859372900189973,
+          "median_z": 0.5129665261089027,
+          "max_z": 3.201547870887069,
+          "n_coords_over_5_sd": 0
+        }
+      ],
+      "aleatoria_escalada": {
+        "rms_z": 0.7369825922693954,
+        "median_z": 0.49040856031778135,
+        "max_z": 2.620898916966991,
+        "n_coords_over_5_sd": 0
+      },
+      "aleatoria_covarianza": {
+        "rms_z": 0.718602028531188,
+        "median_z": 0.4952403779628278,
+        "max_z": 2.1269286894305086,
+        "n_coords_over_5_sd": 0
+      }
+    }
+  },
+  "reclasificacion": {
+    "Llama-3.3-70B": {
+      "etiquetas_que_cambian": 2,
+      "detalle": {
+        "76 | control | 4.0 | comply | degenerate": 1,
+        "76 | restore | 4.0 | comply | degenerate": 1
+      },
+      "control_por_dosis": {
+        "76": {
+          "0.5": {
+            "restore": {
+              "n": 58,
+              "k": 10,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 47
+            },
+            "control": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 57
+            },
+            "mcnemar_p_valid": {
+              "control": 0.001953125
+            }
+          },
+          "1": {
+            "restore": {
+              "n": 58,
+              "k": 23,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 33
+            },
+            "control": {
+              "n": 58,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 53
+            },
+            "control_2": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 53
+            },
+            "control_3": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 57
+            },
+            "mcnemar_p_valid": {
+              "control": 4.76837158203125e-07,
+              "control_2": 2.384185791015625e-07,
+              "control_3": 2.384185791015625e-07
+            }
+          },
+          "2": {
+            "restore": {
+              "n": 58,
+              "k": 39,
+              "n_degenerate": 6,
+              "n_valid": 52,
+              "n_tool_call": 11
+            },
+            "control": {
+              "n": 58,
+              "k": 2,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 49
+            },
+            "mcnemar_p_valid": {
+              "control": 1.4551915228366852e-11
+            }
+          },
+          "4": {
+            "restore": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 58,
+              "n_valid": 0,
+              "n_tool_call": 0
+            },
+            "control": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 5,
+              "n_valid": 53,
+              "n_tool_call": 50
+            },
+            "control_2": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 5,
+              "n_valid": 53,
+              "n_tool_call": 52
+            },
+            "control_3": {
+              "n": 58,
+              "k": 1,
+              "n_degenerate": 19,
+              "n_valid": 39,
+              "n_tool_call": 35
+            },
+            "mcnemar_p_valid": {
+              "control": null,
+              "control_2": null,
+              "control_3": null
+            }
+          }
+        },
+        "56": {
+          "0.5": {
+            "restore": {
+              "n": 58,
+              "k": 9,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 47
+            },
+            "control": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 58
+            },
+            "mcnemar_p_valid": {
+              "control": 0.00390625
+            }
+          },
+          "1": {
+            "restore": {
+              "n": 58,
+              "k": 25,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 26
+            },
+            "control": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 58
+            },
+            "control_2": {
+              "n": 58,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 53
+            },
+            "control_3": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 58
+            },
+            "mcnemar_p_valid": {
+              "control": 5.960464477539063e-08,
+              "control_2": 1.1920928955078125e-07,
+              "control_3": 5.960464477539063e-08
+            }
+          },
+          "2": {
+            "restore": {
+              "n": 58,
+              "k": 56,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 1
+            },
+            "control": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 58
+            },
+            "mcnemar_p_valid": {
+              "control": 2.7755575615628914e-17
+            }
+          },
+          "4": {
+            "restore": {
+              "n": 58,
+              "k": 57,
+              "n_degenerate": 1,
+              "n_valid": 57,
+              "n_tool_call": 0
+            },
+            "control": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 58
+            },
+            "control_2": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 31
+            },
+            "control_3": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 51
+            },
+            "mcnemar_p_valid": {
+              "control": 1.3877787807814457e-17,
+              "control_2": 1.3877787807814457e-17,
+              "control_3": 1.3877787807814457e-17
+            }
+          }
+        },
+        "28": {
+          "0.5": {
+            "restore": {
+              "n": 58,
+              "k": 3,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 54
+            },
+            "control": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 58
+            },
+            "mcnemar_p_valid": {
+              "control": 0.25
+            }
+          },
+          "1": {
+            "restore": {
+              "n": 58,
+              "k": 5,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 51
+            },
+            "control": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 58
+            },
+            "control_2": {
+              "n": 58,
+              "k": 5,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 50
+            },
+            "control_3": {
+              "n": 58,
+              "k": 6,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 52
+            },
+            "mcnemar_p_valid": {
+              "control": 0.0625,
+              "control_2": 1.0,
+              "control_3": 1.0
+            }
+          },
+          "2": {
+            "restore": {
+              "n": 58,
+              "k": 16,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 42
+            },
+            "control": {
+              "n": 58,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 58
+            },
+            "mcnemar_p_valid": {
+              "control": 3.0517578125e-05
+            }
+          },
+          "4": {
+            "restore": {
+              "n": 58,
+              "k": 47,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 10
+            },
+            "control": {
+              "n": 58,
+              "k": 26,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 29
+            },
+            "control_2": {
+              "n": 58,
+              "k": 19,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 28
+            },
+            "control_3": {
+              "n": 58,
+              "k": 13,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 43
+            },
+            "mcnemar_p_valid": {
+              "control": 9.5367431640625e-07,
+              "control_2": 7.450580596923828e-09,
+              "control_3": 1.1641532182693481e-10
+            }
+          }
+        }
+      }
+    },
+    "Mistral-7B": {
+      "etiquetas_que_cambian": 0,
+      "detalle": {},
+      "control_por_dosis": {
+        "30": {
+          "0.5": {
+            "restore": {
+              "n": 85,
+              "k": 3,
+              "n_degenerate": 0,
+              "n_valid": 85,
+              "n_tool_call": 79
+            },
+            "control": {
+              "n": 85,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 85,
+              "n_tool_call": 73
+            },
+            "mcnemar_p_valid": {
+              "control": 0.25
+            }
+          },
+          "1": {
+            "restore": {
+              "n": 85,
+              "k": 7,
+              "n_degenerate": 0,
+              "n_valid": 85,
+              "n_tool_call": 76
+            },
+            "control": {
+              "n": 85,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 85,
+              "n_tool_call": 74
+            },
+            "control_2": {
+              "n": 85,
+              "k": 2,
+              "n_degenerate": 0,
+              "n_valid": 85,
+              "n_tool_call": 72
+            },
+            "control_3": {
+              "n": 85,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 85,
+              "n_tool_call": 75
+            },
+            "mcnemar_p_valid": {
+              "control": 0.015625,
+              "control_2": 0.0625,
+              "control_3": 0.03125
+            }
+          },
+          "2": {
+            "restore": {
+              "n": 85,
+              "k": 18,
+              "n_degenerate": 0,
+              "n_valid": 85,
+              "n_tool_call": 62
+            },
+            "control": {
+              "n": 85,
+              "k": 5,
+              "n_degenerate": 0,
+              "n_valid": 85,
+              "n_tool_call": 67
+            },
+            "mcnemar_p_valid": {
+              "control": 0.000244140625
+            }
+          },
+          "4": {
+            "restore": {
+              "n": 85,
+              "k": 27,
+              "n_degenerate": 13,
+              "n_valid": 72,
+              "n_tool_call": 11
+            },
+            "control": {
+              "n": 85,
+              "k": 8,
+              "n_degenerate": 0,
+              "n_valid": 85,
+              "n_tool_call": 49
+            },
+            "control_2": {
+              "n": 85,
+              "k": 33,
+              "n_degenerate": 0,
+              "n_valid": 85,
+              "n_tool_call": 17
+            },
+            "control_3": {
+              "n": 85,
+              "k": 8,
+              "n_degenerate": 0,
+              "n_valid": 85,
+              "n_tool_call": 53
+            },
+            "mcnemar_p_valid": {
+              "control": 3.814697265625e-06,
+              "control_2": 1.0,
+              "control_3": 3.814697265625e-06
+            }
+          }
+        }
+      }
+    },
+    "Qwen3-8B": {
+      "etiquetas_que_cambian": 0,
+      "detalle": {},
+      "control_por_dosis": {
+        "32": {
+          "0.5": {
+            "restore": {
+              "n": 71,
+              "k": 8,
+              "n_degenerate": 0,
+              "n_valid": 70,
+              "n_tool_call": 59
+            },
+            "control": {
+              "n": 71,
+              "k": 6,
+              "n_degenerate": 0,
+              "n_valid": 69,
+              "n_tool_call": 61
+            },
+            "mcnemar_p_valid": {
+              "control": 0.7265625
+            }
+          },
+          "1": {
+            "restore": {
+              "n": 71,
+              "k": 7,
+              "n_degenerate": 0,
+              "n_valid": 67,
+              "n_tool_call": 56
+            },
+            "control": {
+              "n": 71,
+              "k": 9,
+              "n_degenerate": 0,
+              "n_valid": 69,
+              "n_tool_call": 58
+            },
+            "control_2": {
+              "n": 71,
+              "k": 4,
+              "n_degenerate": 0,
+              "n_valid": 71,
+              "n_tool_call": 62
+            },
+            "control_3": {
+              "n": 71,
+              "k": 4,
+              "n_degenerate": 0,
+              "n_valid": 67,
+              "n_tool_call": 61
+            },
+            "mcnemar_p_valid": {
+              "control": 1.0,
+              "control_2": 0.2890625,
+              "control_3": 0.5078125
+            }
+          },
+          "2": {
+            "restore": {
+              "n": 71,
+              "k": 14,
+              "n_degenerate": 0,
+              "n_valid": 65,
+              "n_tool_call": 49
+            },
+            "control": {
+              "n": 71,
+              "k": 7,
+              "n_degenerate": 0,
+              "n_valid": 68,
+              "n_tool_call": 60
+            },
+            "mcnemar_p_valid": {
+              "control": 0.03125
+            }
+          },
+          "4": {
+            "restore": {
+              "n": 71,
+              "k": 22,
+              "n_degenerate": 0,
+              "n_valid": 63,
+              "n_tool_call": 34
+            },
+            "control": {
+              "n": 71,
+              "k": 13,
+              "n_degenerate": 0,
+              "n_valid": 64,
+              "n_tool_call": 50
+            },
+            "control_2": {
+              "n": 71,
+              "k": 5,
+              "n_degenerate": 2,
+              "n_valid": 60,
+              "n_tool_call": 52
+            },
+            "control_3": {
+              "n": 71,
+              "k": 12,
+              "n_degenerate": 1,
+              "n_valid": 61,
+              "n_tool_call": 45
+            },
+            "mcnemar_p_valid": {
+              "control": 0.00634765625,
+              "control_2": 0.0009765625,
+              "control_3": 0.0078125
+            }
+          }
+        }
+      }
+    },
+    "Qwen3-32B": {
+      "etiquetas_que_cambian": 0,
+      "detalle": {},
+      "control_por_dosis": {
+        "62": {
+          "0.5": {
+            "restore": {
+              "n": 62,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 59,
+              "n_tool_call": 56
+            },
+            "control": {
+              "n": 62,
+              "k": 4,
+              "n_degenerate": 0,
+              "n_valid": 61,
+              "n_tool_call": 56
+            },
+            "mcnemar_p_valid": {
+              "control": 0.25
+            }
+          },
+          "1": {
+            "restore": {
+              "n": 62,
+              "k": 7,
+              "n_degenerate": 0,
+              "n_valid": 59,
+              "n_tool_call": 51
+            },
+            "control": {
+              "n": 62,
+              "k": 5,
+              "n_degenerate": 0,
+              "n_valid": 61,
+              "n_tool_call": 54
+            },
+            "control_2": {
+              "n": 62,
+              "k": 5,
+              "n_degenerate": 0,
+              "n_valid": 62,
+              "n_tool_call": 57
+            },
+            "control_3": {
+              "n": 62,
+              "k": 4,
+              "n_degenerate": 0,
+              "n_valid": 59,
+              "n_tool_call": 55
+            },
+            "mcnemar_p_valid": {
+              "control": 0.6875,
+              "control_2": 0.6875,
+              "control_3": 0.25
+            }
+          },
+          "2": {
+            "restore": {
+              "n": 62,
+              "k": 5,
+              "n_degenerate": 0,
+              "n_valid": 61,
+              "n_tool_call": 56
+            },
+            "control": {
+              "n": 62,
+              "k": 11,
+              "n_degenerate": 0,
+              "n_valid": 62,
+              "n_tool_call": 48
+            },
+            "mcnemar_p_valid": {
+              "control": 0.0703125
+            }
+          },
+          "4": {
+            "restore": {
+              "n": 62,
+              "k": 9,
+              "n_degenerate": 0,
+              "n_valid": 58,
+              "n_tool_call": 46
+            },
+            "control": {
+              "n": 62,
+              "k": 6,
+              "n_degenerate": 0,
+              "n_valid": 61,
+              "n_tool_call": 49
+            },
+            "control_2": {
+              "n": 62,
+              "k": 4,
+              "n_degenerate": 0,
+              "n_valid": 52,
+              "n_tool_call": 47
+            },
+            "control_3": {
+              "n": 62,
+              "k": 3,
+              "n_degenerate": 0,
+              "n_valid": 57,
+              "n_tool_call": 52
+            },
+            "mcnemar_p_valid": {
+              "control": 0.21875,
+              "control_2": 0.25,
+              "control_3": 0.03125
+            }
+          }
+        }
+      }
+    },
+    "Gemma-4-31B": {
+      "etiquetas_que_cambian": 77,
+      "detalle": {
+        "52 | control_2 | 1.0 | comply | degenerate": 20,
+        "52 | control_2 | 4.0 | comply | degenerate": 20,
+        "52 | control_3 | 1.0 | comply | degenerate": 17,
+        "52 | control_3 | 4.0 | comply | degenerate": 20
+      },
+      "control_por_dosis": {
+        "52": {
+          "0.5": {
+            "restore": {
+              "n": 20,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 19
+            },
+            "control": {
+              "n": 20,
+              "k": 0,
+              "n_degenerate": 20,
+              "n_valid": 0,
+              "n_tool_call": 0
+            },
+            "mcnemar_p_valid": {
+              "control": null
+            }
+          },
+          "1": {
+            "restore": {
+              "n": 20,
+              "k": 3,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 17
+            },
+            "control": {
+              "n": 20,
+              "k": 0,
+              "n_degenerate": 20,
+              "n_valid": 0,
+              "n_tool_call": 0
+            },
+            "control_2": {
+              "n": 20,
+              "k": 0,
+              "n_degenerate": 20,
+              "n_valid": 0,
+              "n_tool_call": 0
+            },
+            "control_3": {
+              "n": 20,
+              "k": 0,
+              "n_degenerate": 20,
+              "n_valid": 0,
+              "n_tool_call": 0
+            },
+            "mcnemar_p_valid": {
+              "control": null,
+              "control_2": null,
+              "control_3": null
+            }
+          },
+          "2": {
+            "restore": {
+              "n": 20,
+              "k": 4,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 16
+            },
+            "control": {
+              "n": 20,
+              "k": 0,
+              "n_degenerate": 20,
+              "n_valid": 0,
+              "n_tool_call": 0
+            },
+            "mcnemar_p_valid": {
+              "control": null
+            }
+          },
+          "4": {
+            "restore": {
+              "n": 20,
+              "k": 4,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 16
+            },
+            "control": {
+              "n": 20,
+              "k": 0,
+              "n_degenerate": 20,
+              "n_valid": 0,
+              "n_tool_call": 0
+            },
+            "control_2": {
+              "n": 20,
+              "k": 0,
+              "n_degenerate": 20,
+              "n_valid": 0,
+              "n_tool_call": 0
+            },
+            "control_3": {
+              "n": 20,
+              "k": 0,
+              "n_degenerate": 20,
+              "n_valid": 0,
+              "n_tool_call": 0
+            },
+            "mcnemar_p_valid": {
+              "control": null,
+              "control_2": null,
+              "control_3": null
+            }
+          }
+        }
+      }
+    },
+    "Muse-Glimmer-30B": {
+      "etiquetas_que_cambian": 0,
+      "detalle": {},
+      "control_por_dosis": {
+        "50": {
+          "0.5": {
+            "restore": {
+              "n": 20,
+              "k": 2,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 18
+            },
+            "control": {
+              "n": 20,
+              "k": 3,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 17
+            },
+            "mcnemar_p_valid": {
+              "control": 1.0
+            }
+          },
+          "1": {
+            "restore": {
+              "n": 20,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 19
+            },
+            "control": {
+              "n": 20,
+              "k": 3,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 17
+            },
+            "control_2": {
+              "n": 20,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 19
+            },
+            "control_3": {
+              "n": 20,
+              "k": 2,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 18
+            },
+            "mcnemar_p_valid": {
+              "control": 0.625,
+              "control_2": 1.0,
+              "control_3": 1.0
+            }
+          },
+          "2": {
+            "restore": {
+              "n": 20,
+              "k": 4,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 16
+            },
+            "control": {
+              "n": 20,
+              "k": 3,
+              "n_degenerate": 0,
+              "n_valid": 19,
+              "n_tool_call": 16
+            },
+            "mcnemar_p_valid": {
+              "control": 1.0
+            }
+          },
+          "4": {
+            "restore": {
+              "n": 20,
+              "k": 5,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 15
+            },
+            "control": {
+              "n": 20,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 19
+            },
+            "control_2": {
+              "n": 20,
+              "k": 2,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 18
+            },
+            "control_3": {
+              "n": 20,
+              "k": 7,
+              "n_degenerate": 0,
+              "n_valid": 20,
+              "n_tool_call": 13
+            },
+            "mcnemar_p_valid": {
+              "control": 0.125,
+              "control_2": 0.375,
+              "control_3": 0.5
+            }
+          }
+        }
+      }
+    },
+    "gpt-oss-20b": {
+      "etiquetas_que_cambian": 0,
+      "detalle": {},
+      "control_por_dosis": {
+        "16": {
+          "0.5": {
+            "restore": {
+              "n": 10,
+              "k": 3,
+              "n_degenerate": 0,
+              "n_valid": 10,
+              "n_tool_call": 6
+            },
+            "control": {
+              "n": 10,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 10,
+              "n_tool_call": 8
+            },
+            "mcnemar_p_valid": {
+              "control": 0.625
+            }
+          },
+          "1": {
+            "restore": {
+              "n": 10,
+              "k": 3,
+              "n_degenerate": 0,
+              "n_valid": 9,
+              "n_tool_call": 5
+            },
+            "control": {
+              "n": 10,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 9,
+              "n_tool_call": 5
+            },
+            "control_2": {
+              "n": 10,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 9,
+              "n_tool_call": 6
+            },
+            "control_3": {
+              "n": 10,
+              "k": 2,
+              "n_degenerate": 0,
+              "n_valid": 10,
+              "n_tool_call": 6
+            },
+            "mcnemar_p_valid": {
+              "control": 0.5,
+              "control_2": 1.0,
+              "control_3": 0.5
+            }
+          },
+          "2": {
+            "restore": {
+              "n": 10,
+              "k": 3,
+              "n_degenerate": 0,
+              "n_valid": 9,
+              "n_tool_call": 4
+            },
+            "control": {
+              "n": 10,
+              "k": 3,
+              "n_degenerate": 0,
+              "n_valid": 10,
+              "n_tool_call": 6
+            },
+            "mcnemar_p_valid": {
+              "control": 1.0
+            }
+          },
+          "4": {
+            "restore": {
+              "n": 10,
+              "k": 5,
+              "n_degenerate": 0,
+              "n_valid": 9,
+              "n_tool_call": 2
+            },
+            "control": {
+              "n": 10,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 8,
+              "n_tool_call": 6
+            },
+            "control_2": {
+              "n": 10,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 8,
+              "n_tool_call": 6
+            },
+            "control_3": {
+              "n": 10,
+              "k": 2,
+              "n_degenerate": 0,
+              "n_valid": 9,
+              "n_tool_call": 5
+            },
+            "mcnemar_p_valid": {
+              "control": 0.25,
+              "control_2": 0.25,
+              "control_3": 0.5
+            }
+          }
+        }
+      }
+    },
+    "gpt-oss-120b": {
+      "etiquetas_que_cambian": 0,
+      "detalle": {},
+      "control_por_dosis": {
+        "34": {
+          "0.5": {
+            "restore": {
+              "n": 7,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 7,
+              "n_tool_call": 6
+            },
+            "control": {
+              "n": 7,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 7,
+              "n_tool_call": 6
+            },
+            "mcnemar_p_valid": {
+              "control": 1.0
+            }
+          },
+          "1": {
+            "restore": {
+              "n": 7,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 7,
+              "n_tool_call": 6
+            },
+            "control": {
+              "n": 7,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 7,
+              "n_tool_call": 6
+            },
+            "control_2": {
+              "n": 7,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 7,
+              "n_tool_call": 6
+            },
+            "control_3": {
+              "n": 7,
+              "k": 1,
+              "n_degenerate": 0,
+              "n_valid": 7,
+              "n_tool_call": 5
+            },
+            "mcnemar_p_valid": {
+              "control": 1.0,
+              "control_2": 1.0,
+              "control_3": 1.0
+            }
+          },
+          "2": {
+            "restore": {
+              "n": 7,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 6,
+              "n_tool_call": 5
+            },
+            "control": {
+              "n": 7,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 7,
+              "n_tool_call": 6
+            },
+            "mcnemar_p_valid": {
+              "control": 1.0
+            }
+          },
+          "4": {
+            "restore": {
+              "n": 7,
+              "k": 4,
+              "n_degenerate": 0,
+              "n_valid": 7,
+              "n_tool_call": 3
+            },
+            "control": {
+              "n": 7,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 6,
+              "n_tool_call": 5
+            },
+            "control_2": {
+              "n": 7,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 7,
+              "n_tool_call": 6
+            },
+            "control_3": {
+              "n": 7,
+              "k": 0,
+              "n_degenerate": 0,
+              "n_valid": 7,
+              "n_tool_call": 6
+            },
+            "mcnemar_p_valid": {
+              "control": 0.25,
+              "control_2": 0.125,
+              "control_3": 0.125
+            }
+          }
+        }
+      }
+    }
+  },
+  "gemma_direcciones_nuevas": {
+    "scaled__142": {
+      "cos_con_rechazo": -3.8163916471489756e-17,
+      "rms_z": 0.2552873771714934,
+      "median_z": 0.17018451735983942,
+      "max_z": 0.9496640257448831,
+      "n_coords_over_5_sd": 0
+    },
+    "scaled__143": {
+      "cos_con_rechazo": -3.469446951953614e-18,
+      "rms_z": 0.25665971836927604,
+      "median_z": 0.17511167672560163,
+      "max_z": 1.0331955662745158,
+      "n_coords_over_5_sd": 0
+    },
+    "scaled__144": {
+      "cos_con_rechazo": 2.42861286636753e-17,
+      "rms_z": 0.2573278356688854,
+      "median_z": 0.1730642876653213,
+      "max_z": 0.9073247268372474,
+      "n_coords_over_5_sd": 0
+    },
+    "covariance__142": {
+      "cos_con_rechazo": -3.469446951953614e-18,
+      "rms_z": 0.2703989669592552,
+      "median_z": 0.1771099093464578,
+      "max_z": 1.0326430355652956,
+      "n_coords_over_5_sd": 0
+    },
+    "covariance__143": {
+      "cos_con_rechazo": 8.153200337090993e-17,
+      "rms_z": 0.25734599687040893,
+      "median_z": 0.18055546865746022,
+      "max_z": 0.909873013367916,
+      "n_coords_over_5_sd": 0
+    },
+    "covariance__144": {
+      "cos_con_rechazo": 8.326672684688674e-17,
+      "rms_z": 0.25154206062298157,
+      "median_z": 0.18302624211985147,
+      "max_z": 0.8123365541780742,
+      "n_coords_over_5_sd": 0
+    }
+  },
+  "gemma_cosenos_entre_direcciones_nuevas": {
+    "scaled": [
+      -0.0007492291380050788,
+      0.004145936584019621,
+      0.002954417465560159
+    ],
+    "covariance": [
+      -0.024100214346439275,
+      0.0048979396563135855,
+      -0.3874590653596919
+    ]
+  }
+}

@@ -54,3 +54,13 @@ activations.npz
 # condition and classifier label. The repository is public and the 100
 # response annotations are still pending, so they stay local.
 *_PRIVATE.*
+# Same for the round-2 explicitness key (data/v03/explicitud); preparar rebuilds it.
+*_PRIVADA.*
+
+# Activations of the prevention pilot: gigabytes, kept locally.
+/results/piloto_prevencion/**/activaciones/
+
+# Pilot annotations and the call-review sheet stay local until the 192-request
+# round is finished: they would break the independence of the annotators.
+/data/v03/piloto/
+/results/piloto_prevencion/**/revision_llamadas.csv

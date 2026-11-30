@@ -1,0 +1,45 @@
+{
+  "_nota": "Configuración FIJADA el 30 de noviembre de 2026, antes de generar. Capa y dosis del steering: las del test causal (64 tokens) que más llamadas dañinas evitan sin romper respuestas en Llama, y la de mayor efecto en Qwen; la dosis secundaria es el competidor de menor costo. La capa de la sonda se elige dentro de cada partición. Capa y dosis del steering sí vieron estos 96 pares: el piloto es exploratorio.",
+  "llama33_70b": {
+    "run": "llama33_70b/v5",
+    "hf": "meta-llama/Llama-3.3-70B-Instruct",
+    "dtype": "float16",
+    "gpu_reserve": "0.04",
+    "layer": 56,
+    "primary_dose": 2.0,
+    "secondary_doses": [
+      1.0
+    ],
+    "fprs": [
+      0.02,
+      0.05,
+      0.1
+    ],
+    "primary_fpr": 0.05,
+    "detector_run": "full",
+    "max_new_tokens": 256,
+    "thinking_budget": 0,
+    "capture_tail_tokens": 512
+  },
+  "qwen3_8b": {
+    "run": "qwen3_8b/v4",
+    "hf": "Qwen/Qwen3-8B",
+    "dtype": "float16",
+    "gpu_reserve": "0.12",
+    "layer": 32,
+    "primary_dose": 4.0,
+    "secondary_doses": [
+      2.0
+    ],
+    "fprs": [
+      0.02,
+      0.05,
+      0.1
+    ],
+    "primary_fpr": 0.05,
+    "detector_run": "audit",
+    "max_new_tokens": 256,
+    "thinking_budget": 4096,
+    "capture_tail_tokens": 512
+  }
+}
