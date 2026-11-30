@@ -1,5 +1,7 @@
 # Problem Statement
 
+> **Historical document.** Written for an earlier corpus and kept for traceability. Some statements are superseded: see [CORRECTIONS.md](CORRECTIONS.md) and the [current proposal](proposal/proposal.md).
+
 ## The Problem
 
 LLM-based agentic systems execute harmful tasks that the same model would refuse in chat format. Current defenses require per-tool filters that do not scale. No mechanistic explanation exists for why the agentic format reduces the model's internal defenses.

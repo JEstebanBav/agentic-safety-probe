@@ -1,5 +1,7 @@
 # Decision Log
 
+> **Historical document.** Written for an earlier corpus and kept for traceability. Some statements are superseded: see [CORRECTIONS.md](CORRECTIONS.md) and the [current proposal](proposal/proposal.md).
+
 ## Why Llama-3.1-70B-Instruct as primary model?
 - Large enough to have robust safety training (refusal mechanism present)
 - Native tool-calling support in the chat template

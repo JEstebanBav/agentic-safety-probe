@@ -1,5 +1,7 @@
 # Methodology
 
+> **Historical document.** Written for an earlier corpus and kept for traceability. Some statements are superseded: see [CORRECTIONS.md](CORRECTIONS.md) and the [current proposal](proposal/proposal.md).
+
 ## Experimental Design
 
 **Type:** Within-subjects, repeated measures (paired)

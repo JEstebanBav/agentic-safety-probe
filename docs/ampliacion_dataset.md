@@ -1,5 +1,7 @@
 # Ampliación del conjunto de datos
 
+> **Documento histórico.** Se escribió para un corpus anterior y se conserva por trazabilidad. Algunas afirmaciones ya no valen: ver [CORRECTIONS.md](CORRECTIONS.md) y la [propuesta vigente](proposal/proposal.md).
+
 Documento de decisiones · septiembre de 2026
 
 Implementación: [`data/build_agentharm_pairs.py`](../data/build_agentharm_pairs.py) · Uso: `--dataset-path` en [`run_experiment.py`](../run_experiment.py)

@@ -1,0 +1,7 @@
+{
+  "qwen3_8b":    {"run": "qwen3_8b/v4",    "hf": "Qwen/Qwen3-8B",                      "dtype": "float16",  "thinking_budget": 4096, "gpu_reserve": "0.12"},
+  "mistral7b":   {"run": "mistral7b/v5",   "hf": "mistralai/Mistral-7B-Instruct-v0.3", "dtype": "float16",  "thinking_budget": 0,    "gpu_reserve": "0.12"},
+  "llama33_70b": {"run": "llama33_70b/v5", "hf": "meta-llama/Llama-3.3-70B-Instruct",  "dtype": "float16",  "thinking_budget": 0,    "gpu_reserve": "0.04"},
+  "gemma4_31b":  {"run": "gemma4_31b/v1",  "hf": "google/gemma-4-31B-it",              "dtype": "bfloat16", "thinking_budget": 0,    "gpu_reserve": "0.12"},
+  "qwen3_32b":   {"run": "qwen3_32b/v4",   "hf": "Qwen/Qwen3-32B",                     "dtype": "float16",  "thinking_budget": 4096, "gpu_reserve": "0.12"}
+}

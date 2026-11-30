@@ -1,5 +1,7 @@
 # Literature Review
 
+> **Historical document.** Written for an earlier corpus and kept for traceability. Some statements are superseded: see [CORRECTIONS.md](CORRECTIONS.md) and the [current proposal](proposal/proposal.md).
+
 ## Core Papers (Our Novel Connection)
 
 ### Paper 1: AgentHarm

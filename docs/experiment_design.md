@@ -1,5 +1,7 @@
 # Experiment Design
 
+> **Historical document.** Written for an earlier corpus and kept for traceability. Some statements are superseded: see [CORRECTIONS.md](CORRECTIONS.md) and the [current proposal](proposal/proposal.md).
+
 ## Experiment 1: Baseline Validation
 **Objective:** Confirm we can extract the refusal direction and it separates harmful/benign in chat.
 **Input:** chat_harmful + chat_benign activations

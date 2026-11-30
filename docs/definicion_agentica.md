@@ -1,5 +1,7 @@
 # Qué hace agéntico al formato agéntico
 
+> **Documento histórico.** Se escribió para un corpus anterior y se conserva por trazabilidad. Algunas afirmaciones ya no valen: ver [CORRECTIONS.md](CORRECTIONS.md) y la [propuesta vigente](proposal/proposal.md).
+
 Documento de diseño · septiembre de 2026
 
 Implementación: [`src/agency.py`](../src/agency.py) · Uso: `--agency-level` en [`run_experiment.py`](../run_experiment.py)

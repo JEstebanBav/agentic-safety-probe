@@ -6,7 +6,9 @@ Los archivos se quedan en estas rutas porque las corridas guardadas (`activation
 
 | Ruta | Uso |
 |---|---|
-| [v03/](v03/) | **Corpus v0.3 para la nueva corrida**: 96 pares, grupos temáticos y catálogo neutral. Ver su [README](v03/README.md). |
+| [v03/](v03/) | **Corpus v0.3**, el de los resultados vigentes: 96 pares, grupos temáticos y catálogo neutral. Ver su [README](v03/README.md). |
+| [v03/es/](v03/es/README.md) | Versión en español del corpus v0.3 (solo cambia la solicitud), para el piloto en español. |
+| [piloto/](piloto/prevencion_config.json) | Configuración del piloto de prevención, fijada antes de correr. |
 
 ## Corpus anteriores (no borrar: hay resultados que dependen de ellos)
 

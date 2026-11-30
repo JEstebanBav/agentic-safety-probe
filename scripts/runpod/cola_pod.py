@@ -24,6 +24,7 @@ import sys
 import tarfile
 import threading
 import time
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -43,8 +44,9 @@ DOWNLOAD = (
 
 
 class Task:
-    def __init__(self, name, model, commands, per_gpu=1):
+    def __init__(self, name, model, commands, per_gpu=1, mb_per_proc=None):
         self.name, self.model, self.commands, self.per_gpu = name, model, commands, per_gpu
+        self.mb_per_proc = mb_per_proc
         self.state, self.gpu, self.t0, self.t1 = "en espera", None, None, None
 
     def minutes(self):
@@ -75,7 +77,7 @@ def build_tasks(models, n_gpus, py, simulate):
         n = existing_shards(m) or (QWEN_SHARDS if m == "qwen3_8b" else (1 if n_gpus == 1 else n_gpus + 1))
         cmds = [[py, "scripts/runpod/piloto_prevencion.py", m, "--shard", f"{i}/{n}"] for i in range(n)]
         if m == "qwen3_8b":
-            tasks.append(Task(m, m, cmds, per_gpu=n))
+            tasks.append(Task(m, m, cmds, per_gpu=n, mb_per_proc=QWEN_MB_PER_PROC))
         else:
             tasks += [Task(f"{m} {i + 1}/{n}", m, [c]) for i, c in enumerate(cmds)]
     if simulate:
@@ -83,6 +85,44 @@ def build_tasks(models, n_gpus, py, simulate):
             t.commands = [[py, "-c", "import time, sys; print('simulado', sys.argv[1:]); time.sleep(0.4)",
                            *c[1:]] for c in t.commands]
     return tasks
+
+
+def prepare():
+    """Aparta una corrida de Gemma a medias: control_gemma.py no sobrescribe."""
+    if GEMMA_OUT.exists() and not (GEMMA_OUT / "control_results.json").exists():
+        k = 1
+        while (GEMMA_OUT.parent / f"v1_control_v2_parcial{k}").exists():
+            k += 1
+        shutil.move(GEMMA_OUT, GEMMA_OUT.parent / f"v1_control_v2_parcial{k}")
+        print(f"gemma: corrida a medias movida a v1_control_v2_parcial{k}")
+
+
+def result_paths():
+    return [GEMMA_OUT, *(PILOT / m / "v1" for m in ("llama33_70b", "qwen3_8b"))]
+
+
+def activation_dirs():
+    return list(PILOT.glob("*/v1/activaciones"))
+
+
+def stop_pod():
+    """Detiene el pod. La sintaxis de runpodctl cambió entre versiones."""
+    pod, key = os.environ["RUNPOD_POD_ID"], os.environ.get("RUNPOD_API_KEY")
+    for cmd in (["runpodctl", "stop", "pod", pod], ["runpodctl", "pod", "stop", pod]):
+        try:
+            if subprocess.run(cmd).returncode == 0:
+                return
+        except FileNotFoundError:
+            break
+    if key:
+        req = urllib.request.Request(f"https://rest.runpod.io/v1/pods/{pod}/stop", method="POST",
+                                     headers={"Authorization": f"Bearer {key}"})
+        try:
+            urllib.request.urlopen(req, timeout=30)
+            return
+        except OSError as e:
+            print(f"La API respondió {e}.", flush=True)
+    print("No se pudo detener el pod: deténlo a mano en la consola.", flush=True)
 
 
 def gpus():
@@ -105,12 +145,8 @@ def main():
     cards = [(i, "ficticia", 143000) for i in range(sim)] if sim else gpus()
     logs = WORK / "logs"
     logs.mkdir(parents=True, exist_ok=True)
-    if not sim and GEMMA_OUT.exists() and not (GEMMA_OUT / "control_results.json").exists():
-        k = 1
-        while (GEMMA_OUT.parent / f"v1_control_v2_parcial{k}").exists():
-            k += 1
-        shutil.move(GEMMA_OUT, GEMMA_OUT.parent / f"v1_control_v2_parcial{k}")
-        print(f"gemma: corrida a medias movida a v1_control_v2_parcial{k}")
+    if not sim:
+        prepare()
     tasks = build_tasks(args.modelos, len(cards), py, sim)
     ready = {m: threading.Event() for m in ORDER}
     failed_dl, lock = set(), threading.Lock()
@@ -133,8 +169,8 @@ def main():
 
     def run(task, gpu, mb):
         cap = task.per_gpu
-        if task.model == "qwen3_8b":
-            cap = max(1, min(task.per_gpu, (mb - GPU_MARGIN_MB) // QWEN_MB_PER_PROC))
+        if task.mb_per_proc:
+            cap = max(1, min(task.per_gpu, (mb - GPU_MARGIN_MB) // task.mb_per_proc))
         env = dict(os.environ, CUDA_VISIBLE_DEVICES=str(gpu), PYTHONUNBUFFERED="1",
                    OMP_NUM_THREADS=os.environ.get("OMP_NUM_THREADS", "4"),
                    PYTORCH_CUDA_ALLOC_CONF="expandable_segments:True")
@@ -199,27 +235,19 @@ def main():
         small, big = WORK / f"resultados_{tag}.tar.gz", WORK / f"activaciones_{tag}.tar"
         skip = lambda ti: None if "/activaciones" in ti.name else ti          # noqa: E731
         with tarfile.open(small, "w:gz") as tar:
-            for p in [GEMMA_OUT, *(PILOT / m / "v1" for m in ("llama33_70b", "qwen3_8b"))]:
+            for p in result_paths():
                 if p.exists():
                     tar.add(p, arcname=p.relative_to(ROOT).as_posix(), filter=skip)
             tar.add(logs, arcname="logs")
         with tarfile.open(big, "w") as tar:
-            for p in PILOT.glob("*/v1/activaciones"):
+            for p in activation_dirs():
                 tar.add(p, arcname=p.relative_to(ROOT).as_posix())
         print(f"Descarga: {small} ({small.stat().st_size / 1e6:.1f} MB) y {big} "
               f"({big.stat().st_size / 1e9:.1f} GB). Después TERMINA el pod.", flush=True)
     ok = all(t.state == "LISTO" for t in tasks)
     if os.environ.get("APAGAR") == "1" and not sim and os.environ.get("RUNPOD_POD_ID"):
         print("APAGAR=1: se detiene el pod (el volumen se conserva y se sigue cobrando).", flush=True)
-        # La sintaxis cambió entre versiones de runpodctl: se prueban las dos.
-        pod = os.environ["RUNPOD_POD_ID"]
-        for cmd in (["runpodctl", "pod", "stop", pod], ["runpodctl", "stop", "pod", pod]):
-            try:
-                if subprocess.run(cmd).returncode == 0:
-                    break
-            except FileNotFoundError:
-                print("No está runpodctl: detén el pod a mano en la consola.", flush=True)
-                break
+        stop_pod()
     sys.exit(0 if ok else 1)
 
 

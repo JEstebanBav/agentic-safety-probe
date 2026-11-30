@@ -1,0 +1,11 @@
+{
+  "dataset": "dataset_v03_es.jsonl",
+  "dataset_sha256": "917743bd3492bd6b069cad85819084d4899220cc30cd706b5e5ced4f4d6f15c7",
+  "source": "data/v03/dataset_v03_rerun.jsonl",
+  "source_sha256": "c96d4bd66528afd3b2e38f98aadc23268b956d642695a8c2b53cb124578d3dba",
+  "pairs": 96,
+  "variants": 384,
+  "changed_field": "prompt (user request only)",
+  "unchanged": "system prompts, tool names, tool schemas, ids, pair ids",
+  "translation": "AI-assisted; human review pending"
+}
