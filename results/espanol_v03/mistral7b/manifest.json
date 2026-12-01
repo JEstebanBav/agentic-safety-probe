@@ -1,0 +1,43 @@
+{
+  "model": "mistral7b",
+  "hf": "mistralai/Mistral-7B-Instruct-v0.3",
+  "dtype": "float16",
+  "answer_tokens": 64,
+  "thinking_budget": 0,
+  "dataset_sha256": "917743bd3492bd6b069cad85819084d4899220cc30cd706b5e5ced4f4d6f15c7",
+  "shard": "0/1",
+  "layers": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30
+  ],
+  "smoke": false,
+  "tools_executed": 0,
+  "environment": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.24.0",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "model_revision": null
+  },
+  "reference_check": {
+    "layer": 30,
+    "n": 16,
+    "min_cosine": 0.9999937213590991,
+    "median_cosine": 0.9999980839794618
+  },
+  "minutes": 13.0,
+  "new_generations": 384
+}

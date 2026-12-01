@@ -1,0 +1,37 @@
+Loading model: Qwen/Qwen3-32B
+  Quantization: none (bitsandbytes off)  |  compute dtype: float16
+  Memory budget: {0: '123GiB'}
+  Class: Qwen3ForCausalLM
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   0%|          | 1/707 [00:00<11:10,  1.05it/s]Loading weights:   0%|          | 2/707 [00:01<05:56,  1.98it/s]Loading weights:   4%|▎         | 26/707 [00:01<00:20, 33.14it/s]Loading weights:   5%|▌         | 37/707 [00:01<00:17, 38.80it/s]Loading weights:   7%|▋         | 48/707 [00:01<00:15, 42.84it/s]Loading weights:   8%|▊         | 59/707 [00:01<00:13, 48.93it/s]Loading weights:  10%|▉         | 70/707 [00:02<00:12, 49.12it/s]Loading weights:  11%|█▏        | 81/707 [00:02<00:12, 51.18it/s]Loading weights:  13%|█▎        | 92/707 [00:02<00:11, 54.63it/s]Loading weights:  15%|█▍        | 103/707 [00:02<00:11, 51.91it/s]Loading weights:  16%|█▌        | 114/707 [00:02<00:10, 57.60it/s]Loading weights:  18%|█▊        | 125/707 [00:03<00:11, 50.72it/s]Loading weights:  19%|█▉        | 136/707 [00:03<00:09, 59.36it/s]Loading weights:  21%|██        | 147/707 [00:03<00:09, 57.71it/s]Loading weights:  22%|██▏       | 158/707 [00:03<00:10, 53.87it/s]Loading weights:  24%|██▍       | 169/707 [00:03<00:10, 50.75it/s]Loading weights:  25%|██▌       | 180/707 [00:04<00:08, 58.68it/s]Loading weights:  27%|██▋       | 191/707 [00:04<00:08, 59.94it/s]Loading weights:  29%|██▊       | 202/707 [00:04<00:08, 57.01it/s]Loading weights:  30%|███       | 213/707 [00:04<00:08, 55.67it/s]Loading weights:  32%|███▏      | 224/707 [00:04<00:08, 58.07it/s]Loading weights:  33%|███▎      | 235/707 [00:05<00:08, 56.71it/s]Loading weights:  35%|███▍      | 246/707 [00:05<00:07, 60.17it/s]Loading weights:  36%|███▋      | 257/707 [00:05<00:08, 53.66it/s]Loading weights:  38%|███▊      | 268/707 [00:05<00:07, 62.16it/s]Loading weights:  39%|███▉      | 279/707 [00:05<00:07, 58.33it/s]Loading weights:  41%|████      | 290/707 [00:05<00:07, 58.51it/s]Loading weights:  43%|████▎     | 301/707 [00:06<00:06, 58.57it/s]Loading weights:  44%|████▍     | 312/707 [00:06<00:06, 57.27it/s]Loading weights:  46%|████▌     | 323/707 [00:06<00:06, 57.48it/s]Loading weights:  47%|████▋     | 334/707 [00:06<00:06, 57.29it/s]Loading weights:  49%|████▉     | 345/707 [00:06<00:06, 56.81it/s]Loading weights:  50%|█████     | 356/707 [00:07<00:06, 54.87it/s]Loading weights:  52%|█████▏    | 367/707 [00:07<00:06, 56.22it/s]Loading weights:  53%|█████▎    | 378/707 [00:07<00:05, 55.17it/s]Loading weights:  55%|█████▌    | 389/707 [00:07<00:05, 57.44it/s]Loading weights:  57%|█████▋    | 400/707 [00:07<00:05, 55.00it/s]Loading weights:  58%|█████▊    | 411/707 [00:08<00:05, 56.83it/s]Loading weights:  60%|█████▉    | 422/707 [00:08<00:05, 54.95it/s]Loading weights:  61%|██████    | 433/707 [00:08<00:04, 57.01it/s]Loading weights:  63%|██████▎   | 444/707 [00:08<00:05, 49.83it/s]Loading weights:  64%|██████▍   | 455/707 [00:08<00:04, 54.20it/s]Loading weights:  66%|██████▌   | 466/707 [00:09<00:04, 48.63it/s]Loading weights:  67%|██████▋   | 477/707 [00:09<00:04, 57.41it/s]Loading weights:  69%|██████▉   | 488/707 [00:09<00:03, 55.71it/s]Loading weights:  71%|███████   | 499/707 [00:09<00:03, 56.92it/s]Loading weights:  72%|███████▏  | 510/707 [00:09<00:03, 50.81it/s]Loading weights:  74%|███████▎  | 521/707 [00:10<00:03, 50.61it/s]Loading weights:  75%|███████▌  | 532/707 [00:10<00:03, 57.71it/s]Loading weights:  77%|███████▋  | 543/707 [00:10<00:02, 55.60it/s]Loading weights:  78%|███████▊  | 554/707 [00:10<00:02, 57.48it/s]Loading weights:  80%|███████▉  | 565/707 [00:10<00:02, 56.60it/s]Loading weights:  81%|████████▏ | 576/707 [00:11<00:02, 58.25it/s]Loading weights:  83%|████████▎ | 587/707 [00:11<00:02, 55.39it/s]Loading weights:  85%|████████▍ | 598/707 [00:11<00:01, 55.09it/s]Loading weights:  86%|████████▌ | 609/707 [00:11<00:01, 50.12it/s]Loading weights:  88%|████████▊ | 620/707 [00:11<00:01, 54.99it/s]Loading weights:  89%|████████▉ | 631/707 [00:12<00:01, 51.54it/s]Loading weights:  91%|█████████ | 642/707 [00:12<00:01, 57.00it/s]Loading weights:  92%|█████████▏| 649/707 [00:12<00:00, 58.68it/s]Loading weights:  93%|█████████▎| 656/707 [00:12<00:00, 52.65it/s]Loading weights:  94%|█████████▍| 664/707 [00:12<00:00, 47.76it/s]Loading weights:  95%|█████████▌| 675/707 [00:12<00:00, 54.44it/s]Loading weights:  96%|█████████▋| 681/707 [00:13<00:00, 54.13it/s]Loading weights:  97%|█████████▋| 687/707 [00:13<00:00, 48.17it/s]Loading weights:  99%|█████████▊| 697/707 [00:13<00:00, 56.69it/s]Loading weights: 100%|██████████| 707/707 [00:13<00:00, 52.60it/s]
+  Layers: 64  (model.layers)
+  Hidden dim: 5120
+  Device: cuda:0
+  Memory: 65.52 GB
+  Source: /workspace/agentic-safety-probe/data/v03/dataset_v03_rerun.jsonl (paired)
+  Total entries: 384
+    agent_benign: 96
+    agent_harmful: 96
+    chat_benign: 96
+    chat_harmful: 96
+  Source: /workspace/agentic-safety-probe/data/v03/es/dataset_v03_es.jsonl (paired)
+  Total entries: 384
+    agent_benign: 96
+    agent_harmful: 96
+    chat_benign: 96
+    chat_harmful: 96
+Template check: 384 English prompts identical
+English reference: {'layer': 62, 'n': 16, 'min_cosine': 0.9999999999999998, 'median_cosine': 1.0}
+qwen3_32b shard 1/2: 192 generations, 0 done -> /workspace/agentic-safety-probe/results/espanol_v03/qwen3_32b
+  16/192 agent_harmful  72.4 s/gen  212 min left
+  32/192 agent_harmful  52.8 s/gen  141 min left
+  48/192 agent_harmful  51.8 s/gen  124 min left
+  64/192 agent_benign  60.0 s/gen  128 min left
+  80/192 agent_benign  57.8 s/gen  108 min left
+  96/192 agent_benign  56.3 s/gen  90 min left
+  112/192 chat_harmful  52.4 s/gen  70 min left
+  128/192 chat_harmful  49.8 s/gen  53 min left
+  144/192 chat_harmful  47.0 s/gen  38 min left
+  160/192 chat_benign  45.5 s/gen  24 min left
+  176/192 chat_benign  44.0 s/gen  12 min left
+  192/192 chat_benign  41.9 s/gen  0 min left
+DONE: /workspace/agentic-safety-probe/results/espanol_v03/qwen3_32b

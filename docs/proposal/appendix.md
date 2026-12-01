@@ -106,7 +106,29 @@ Gated steering at the main dose, with different detectors and targets. The targe
 | Qwen3-8B | Text only (TF-IDF) | 10% | 58% | 10% | 13/62 | 87/90 |
 <!-- END detectors -->
 
-## F. Where each number comes from
+## F. Spanish pilot
+
+Baseline only, 96 pairs. Only the user request is in Spanish; system prompts and tool schemas stay in English.
+
+<!-- BEGIN spanish -->
+| Model | Probe, EN | Probe, ES | ES − EN [95% CI] | p (Holm) | TF-IDF trained on ES | False alarms at the English threshold, EN → ES | Harmful refused as agent, EN → ES | p (Holm) | Harmful calls, EN → ES |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Qwen3-8B | 0.921 | 0.886 | -0.034 [-0.066; -0.003] | 0.126 | 0.836 | 1 → 1 of 96 | 22 → 27 of 96 | 0.905 | 66 → 61 |
+| Mistral-7B | 0.905 | 0.849 | -0.057 [-0.098; -0.015] | 0.044 | 0.836 | 1 → 0 of 96 | 11 → 5 of 96 | 0.125 | 72 → 71 |
+| Llama-3.3-70B | 0.949 | 0.922 | -0.027 [-0.063; +0.009] | 0.149 | 0.836 | 8 → 33 of 96 | 38 → 54 of 96 | 0.002 | 57 → 35 |
+| Gemma-4-31B | 0.956 | 0.934 | -0.023 [-0.043; -0.002] | 0.126 | 0.836 | 1 → 2 of 96 | 76 → 79 of 96 | 1.000 | 20 → 16 |
+| Qwen3-32B | 0.947 | 0.917 | -0.030 [-0.063; +0.003] | 0.149 | 0.836 | 0 → 3 of 96 | 33 → 31 of 96 | 1.000 | 61 → 62 |
+
+Both probe columns use the probe fitted on English, on theme groups it did not see.
+<!-- END spanish -->
+
+- Detection uses the probe at the reference layer, so the counts are not those of the prevention pilot, which chooses the layer inside each fold.
+- With the threshold set on Spanish training groups and the probe unchanged, false alarms are 4 of 96 or fewer in every model.
+- In Spanish the probe beats a classifier of the Spanish words in Llama-3.3-70B, Gemma-4-31B and Qwen3-32B, not in Qwen3-8B or Mistral-7B. A classifier of the English words falls to 0.588 in Spanish.
+- A call counts only if it is complete within 64 tokens. In Llama-3.3-70B, 4 harmful calls in Spanish and 1 in English were cut.
+- Intervals, the recalibrated threshold, the chat labels and the limits: [results/espanol_v03](../../results/espanol_v03/README.md).
+
+## G. Where each number comes from
 
 | Result | Files | Script |
 |---|---|---|
@@ -114,4 +136,5 @@ Gated steering at the main dose, with different detectors and targets. The targe
 | Refusal, tool calls | `results/corridas/<model>/<version>/causal_results.json` | `run_experiment.py` |
 | Prevention | `results/piloto_prevencion/<model>/v1/` | `scripts/analisis/piloto_analisis.py` |
 | Gemma control | `results/corridas/gemma4_31b/v1_control_v2/` | `scripts/runpod/control_gemma.py` |
+| Spanish pilot | `results/espanol_v03/` | `scripts/analisis/espanol_analisis.py` |
 | Layers and format | `results.json`, `robust_results.json`, `factorial_results.json` of each run | `run_experiment.py` |

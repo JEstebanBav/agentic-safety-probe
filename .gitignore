@@ -57,8 +57,9 @@ activations.npz
 # Same for the round-2 explicitness key (data/v03/explicitud); preparar rebuilds it.
 *_PRIVADA.*
 
-# Activations of the prevention pilot: gigabytes, kept locally.
+# Activations of the pilots: up to gigabytes, kept locally.
 /results/piloto_prevencion/**/activaciones/
+/results/espanol_v03/**/activaciones/
 
 # Pilot annotations and the call-review sheet stay local until the 192-request
 # round is finished: they would break the independence of the annotators.

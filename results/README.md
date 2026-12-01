@@ -13,7 +13,7 @@ results/
 ├── comparativa/                   tablas entre modelos: tfidf_v03/ (detección) y
 │                                  control_aleatorio_v03/ (control de Gemma)
 ├── piloto_prevencion/<modelo>/    piloto de prevención: tablas en v1/tablas_piloto.md
-├── espanol_v03/<modelo>/          piloto en español (cuando haya corridas)
+├── espanol_v03/<modelo>/          piloto en español: tablas en espanol_tablas.md
 └── registro.json                  lo que ningún archivo registra
 ```
 

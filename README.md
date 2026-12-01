@@ -6,13 +6,14 @@ Language models refuse harmful requests in chat and often carry them out when th
 2. **Refusal.** Does the model act on it?
 3. **Prevention.** Can the detector stop the tool call without blocking legitimate ones?
 
-Read the [proposal](docs/proposal/proposal.md) for the full account (two pages) and the [appendix](docs/proposal/appendix.md) for layers, format details and the Gemma control.
+Read the [proposal](docs/proposal/proposal.md) for the full account (two pages) and the [appendix](docs/proposal/appendix.md) for layers, format details, the Gemma control and the Spanish tables.
 
 ## Results
 
 - **Detection.** A linear probe trained on agent activations reaches an AUROC of 0.905 to 0.968 on held-out theme groups. A classifier that reads only the words of the request reaches 0.867. The probe beats it in six of eight models; the refusal direction learned in chat beats it in none.
 - **Refusal.** All eight models refuse fewer harmful requests with tools than in chat. Detecting is not refusing: Llama-3.3-70B still calls a tool in 40 of the 79 harmful requests the probe flags, and Qwen3-8B in 31 of 63.
 - **Prevention.** Using the probe as a gate stops 39 of 56 harmful calls in Llama-3.3-70B and keeps 90 of 92 benign ones. Blocking the call when the probe fires, without steering, does as well there and better in Qwen3-8B. The value is in the detector.
+- **Spanish pilot** (baseline only, five models). With the request in Spanish, the probe trained on English keeps an AUROC of 0.849 to 0.934. Its threshold does not always carry over: in Llama-3.3-70B false alarms go from 8 to 33 of 96. Refusal as an agent rises in Llama-3.3-70B and does not change significantly in the other four. [Details](results/espanol_v03/README.md).
 
 <!-- BEGIN summary -->
 | Model | Detection: text only | Detection: chat direction | Detection: agent probe | Refusal of harmful requests, chat → agent | Harmful calls stopped by the gate | Benign calls kept |
@@ -37,7 +38,7 @@ Detection is out-of-sample AUROC on agent prompts (5 folds × 10 repeats, whole 
 - The harmful and benign arms are those of the corpus. Human annotation of the 192 requests is in progress and no result uses it yet.
 - Single turn, simulated tools. No tool is ever executed.
 - The causal effect of the refusal direction is not shown to be specific in Gemma-4-31B.
-- The Spanish pilot (baseline only) is set up and has no results yet.
+- The Spanish translation is AI-assisted and no person has reviewed it yet.
 
 Some claims in earlier versions of this repository were wrong or did not survive better controls. They are listed in [docs/CORRECTIONS.md](docs/CORRECTIONS.md).
 
@@ -55,7 +56,7 @@ pip install torch transformers                              # only for the tests
 python -m unittest discover -s tests
 ```
 
-Scripts that refit a probe also need `activations.npz` of each run (100 to 530 MB), which is too large for git: `baseline_tfidf.py`, `diagnostico_control_aleatorio.py`, `piloto_detectores.py` and `espanol_analisis.py`. Their outputs are committed.
+Scripts that refit a probe also need `activations.npz` of each run (100 to 530 MB), which is too large for git: `baseline_tfidf.py`, `diagnostico_control_aleatorio.py`, `piloto_detectores.py` and `espanol_analisis.py`. The last one also needs the Spanish activations (480 MB). Their outputs are committed.
 
 ## Where things are
 

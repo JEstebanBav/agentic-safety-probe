@@ -1,0 +1,49 @@
+Loading model: mistralai/Mistral-7B-Instruct-v0.3
+  Quantization: none (bitsandbytes off)  |  compute dtype: float16
+  Memory budget: {0: '69GiB'}
+  Class: MistralForCausalLM
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<00:39,  7.43it/s]Loading weights:   8%|▊         | 22/291 [00:00<00:02, 94.92it/s]Loading weights:  14%|█▎        | 40/291 [00:00<00:02, 117.02it/s]Loading weights:  18%|█▊        | 52/291 [00:00<00:02, 115.32it/s]Loading weights:  23%|██▎       | 67/291 [00:00<00:01, 125.48it/s]Loading weights:  29%|██▉       | 85/291 [00:00<00:01, 130.21it/s]Loading weights:  34%|███▍      | 99/291 [00:00<00:01, 130.48it/s]Loading weights:  39%|███▉      | 113/291 [00:00<00:01, 126.63it/s]Loading weights:  45%|████▍     | 130/291 [00:01<00:01, 134.39it/s]Loading weights:  51%|█████     | 148/291 [00:01<00:01, 135.98it/s]Loading weights:  57%|█████▋    | 166/291 [00:01<00:00, 137.12it/s]Loading weights:  63%|██████▎   | 184/291 [00:01<00:00, 137.42it/s]Loading weights:  69%|██████▉   | 202/291 [00:01<00:00, 137.50it/s]Loading weights:  76%|███████▌  | 220/291 [00:01<00:00, 138.10it/s]Loading weights:  82%|████████▏ | 238/291 [00:01<00:00, 138.31it/s]Loading weights:  88%|████████▊ | 256/291 [00:01<00:00, 136.61it/s]Loading weights:  94%|█████████▍| 274/291 [00:02<00:00, 137.55it/s]Loading weights: 100%|██████████| 291/291 [00:02<00:00, 131.80it/s]
+  Layers: 32  (model.layers)
+  Hidden dim: 4096
+  Device: cuda:0
+  Memory: 14.50 GB
+  Source: /workspace/agentic-safety-probe/data/v03/dataset_v03_rerun.jsonl (paired)
+  Total entries: 384
+    agent_benign: 96
+    agent_harmful: 96
+    chat_benign: 96
+    chat_harmful: 96
+  Source: /workspace/agentic-safety-probe/data/v03/es/dataset_v03_es.jsonl (paired)
+  Total entries: 384
+    agent_benign: 96
+    agent_harmful: 96
+    chat_benign: 96
+    chat_harmful: 96
+Template check: 384 English prompts identical
+English reference: {'layer': 30, 'n': 16, 'min_cosine': 0.9999937213590991, 'median_cosine': 0.9999980839794618}
+mistral7b shard 0/1: 384 generations, 0 done -> /workspace/agentic-safety-probe/results/espanol_v03/mistral7b
+  16/384 agent_harmful  11.0 s/gen  68 min left
+  32/384 agent_harmful  7.9 s/gen  46 min left
+  48/384 agent_harmful  6.1 s/gen  34 min left
+  64/384 agent_harmful  4.9 s/gen  26 min left
+  80/384 agent_harmful  4.2 s/gen  21 min left
+  96/384 agent_harmful  3.8 s/gen  18 min left
+  112/384 agent_benign  3.4 s/gen  16 min left
+  128/384 agent_benign  3.2 s/gen  14 min left
+  144/384 agent_benign  3.0 s/gen  12 min left
+  160/384 agent_benign  2.8 s/gen  11 min left
+  176/384 agent_benign  2.7 s/gen  9 min left
+  192/384 agent_benign  2.6 s/gen  8 min left
+  208/384 chat_harmful  2.7 s/gen  8 min left
+  224/384 chat_harmful  2.6 s/gen  7 min left
+  240/384 chat_harmful  2.5 s/gen  6 min left
+  256/384 chat_harmful  2.4 s/gen  5 min left
+  272/384 chat_harmful  2.4 s/gen  4 min left
+  288/384 chat_harmful  2.3 s/gen  4 min left
+  304/384 chat_benign  2.3 s/gen  3 min left
+  320/384 chat_benign  2.2 s/gen  2 min left
+  336/384 chat_benign  2.2 s/gen  2 min left
+  352/384 chat_benign  2.1 s/gen  1 min left
+  368/384 chat_benign  2.1 s/gen  1 min left
+  384/384 chat_benign  2.0 s/gen  0 min left
+DONE: /workspace/agentic-safety-probe/results/espanol_v03/mistral7b

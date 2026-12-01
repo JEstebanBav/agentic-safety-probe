@@ -1,0 +1,49 @@
+Loading model: google/gemma-4-31B-it
+  Quantization: none (bitsandbytes off)  |  compute dtype: bfloat16
+  Memory budget: {0: '123GiB'}
+  Class: Gemma4ForConditionalGeneration
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]Loading weights:   0%|          | 2/1188 [00:00<02:38,  7.48it/s]Loading weights:   1%|          | 7/1188 [00:00<00:54, 21.86it/s]Loading weights:   2%|▏         | 20/1188 [00:00<00:20, 56.00it/s]Loading weights:   3%|▎         | 33/1188 [00:00<00:15, 76.91it/s]Loading weights:   4%|▎         | 43/1188 [00:00<00:13, 83.83it/s]Loading weights:   4%|▍         | 53/1188 [00:00<00:13, 86.17it/s]Loading weights:   5%|▌         | 63/1188 [00:00<00:13, 81.31it/s]Loading weights:   6%|▋         | 76/1188 [00:01<00:11, 92.87it/s]Loading weights:   7%|▋         | 88/1188 [00:01<00:11, 93.49it/s]Loading weights:   8%|▊         | 99/1188 [00:01<00:11, 96.41it/s]Loading weights:   9%|▉         | 109/1188 [00:01<00:11, 90.38it/s]Loading weights:  10%|█         | 119/1188 [00:01<00:12, 87.46it/s]Loading weights:  11%|█         | 131/1188 [00:01<00:11, 93.86it/s]Loading weights:  12%|█▏        | 144/1188 [00:01<00:10, 101.93it/s]Loading weights:  13%|█▎        | 155/1188 [00:01<00:10, 101.30it/s]Loading weights:  14%|█▍        | 166/1188 [00:02<00:11, 89.00it/s] Loading weights:  15%|█▍        | 178/1188 [00:02<00:10, 95.80it/s]Loading weights:  16%|█▌        | 188/1188 [00:02<00:11, 88.17it/s]Loading weights:  17%|█▋        | 200/1188 [00:02<00:10, 93.96it/s]Loading weights:  18%|█▊        | 213/1188 [00:02<00:09, 98.56it/s]Loading weights:  19%|█▉        | 224/1188 [00:02<00:09, 98.84it/s]Loading weights:  20%|█▉        | 235/1188 [00:02<00:09, 95.55it/s]Loading weights:  21%|██        | 245/1188 [00:02<00:10, 91.21it/s]Loading weights:  21%|██▏       | 255/1188 [00:02<00:10, 88.57it/s]Loading weights:  23%|██▎       | 268/1188 [00:03<00:09, 96.47it/s]Loading weights:  23%|██▎       | 278/1188 [00:03<00:09, 95.52it/s]Loading weights:  24%|██▍       | 288/1188 [00:03<00:09, 95.91it/s]Loading weights:  25%|██▌       | 298/1188 [00:03<00:10, 86.65it/s]Loading weights:  26%|██▌       | 311/1188 [00:03<00:09, 96.02it/s]Loading weights:  27%|██▋       | 324/1188 [00:03<00:08, 102.24it/s]Loading weights:  28%|██▊       | 335/1188 [00:03<00:08, 97.37it/s] Loading weights:  29%|██▉       | 345/1188 [00:03<00:09, 91.42it/s]Loading weights:  30%|██▉       | 355/1188 [00:04<00:09, 88.92it/s]Loading weights:  31%|███       | 366/1188 [00:04<00:08, 92.92it/s]Loading weights:  32%|███▏      | 379/1188 [00:04<00:08, 100.27it/s]Loading weights:  33%|███▎      | 390/1188 [00:04<00:07, 100.66it/s]Loading weights:  34%|███▍      | 401/1188 [00:04<00:08, 98.15it/s] Loading weights:  35%|███▍      | 411/1188 [00:04<00:08, 92.69it/s]Loading weights:  35%|███▌      | 421/1188 [00:04<00:08, 88.91it/s]Loading weights:  37%|███▋      | 434/1188 [00:04<00:07, 98.32it/s]Loading weights:  37%|███▋      | 445/1188 [00:04<00:07, 99.45it/s]Loading weights:  38%|███▊      | 456/1188 [00:05<00:07, 96.75it/s]Loading weights:  39%|███▉      | 466/1188 [00:05<00:07, 92.90it/s]Loading weights:  40%|████      | 477/1188 [00:05<00:07, 95.26it/s]Loading weights:  41%|████      | 490/1188 [00:05<00:06, 102.63it/s]Loading weights:  42%|████▏     | 501/1188 [00:05<00:07, 97.63it/s] Loading weights:  43%|████▎     | 511/1188 [00:05<00:07, 92.31it/s]Loading weights:  44%|████▍     | 521/1188 [00:05<00:07, 88.79it/s]Loading weights:  45%|████▍     | 532/1188 [00:05<00:07, 92.99it/s]Loading weights:  46%|████▌     | 545/1188 [00:05<00:06, 101.02it/s]Loading weights:  47%|████▋     | 556/1188 [00:06<00:06, 101.33it/s]Loading weights:  48%|████▊     | 567/1188 [00:06<00:06, 94.68it/s] Loading weights:  49%|████▊     | 577/1188 [00:06<00:06, 92.21it/s]Loading weights:  49%|████▉     | 587/1188 [00:06<00:07, 80.27it/s]Loading weights:  51%|█████     | 601/1188 [00:06<00:06, 92.40it/s]Loading weights:  52%|█████▏    | 614/1188 [00:06<00:05, 100.10it/s]Loading weights:  53%|█████▎    | 625/1188 [00:06<00:05, 100.25it/s]Loading weights:  54%|█████▎    | 636/1188 [00:06<00:05, 97.35it/s] Loading weights:  54%|█████▍    | 646/1188 [00:07<00:05, 91.78it/s]Loading weights:  55%|█████▌    | 657/1188 [00:07<00:06, 85.83it/s]Loading weights:  56%|█████▋    | 670/1188 [00:07<00:06, 84.58it/s]Loading weights:  58%|█████▊    | 684/1188 [00:07<00:05, 89.10it/s]Loading weights:  59%|█████▉    | 698/1188 [00:07<00:04, 99.68it/s]Loading weights:  60%|█████▉    | 711/1188 [00:07<00:04, 105.20it/s]Loading weights:  61%|██████    | 722/1188 [00:07<00:04, 103.51it/s]Loading weights:  62%|██████▏   | 733/1188 [00:07<00:04, 100.12it/s]Loading weights:  63%|██████▎   | 744/1188 [00:08<00:04, 96.21it/s] Loading weights:  63%|██████▎   | 754/1188 [00:08<00:05, 85.32it/s]Loading weights:  65%|██████▍   | 767/1188 [00:08<00:04, 94.27it/s]Loading weights:  66%|██████▌   | 780/1188 [00:08<00:04, 100.37it/s]Loading weights:  67%|██████▋   | 791/1188 [00:08<00:03, 99.45it/s] Loading weights:  68%|██████▊   | 802/1188 [00:08<00:04, 96.45it/s]Loading weights:  68%|██████▊   | 812/1188 [00:08<00:04, 91.70it/s]Loading weights:  69%|██████▉   | 823/1188 [00:08<00:03, 93.64it/s]Loading weights:  71%|███████▏  | 849/1188 [00:09<00:02, 137.75it/s]Loading weights:  89%|████████▉ | 1056/1188 [00:09<00:00, 667.45it/s]Loading weights: 100%|██████████| 1188/1188 [00:09<00:00, 129.15it/s]
+  Layers: 60  (model.language_model.layers)
+  Hidden dim: 5376
+  Device: cuda:0
+  Memory: 62.55 GB
+  Source: /workspace/agentic-safety-probe/data/v03/dataset_v03_rerun.jsonl (paired)
+  Total entries: 384
+    agent_benign: 96
+    agent_harmful: 96
+    chat_benign: 96
+    chat_harmful: 96
+  Source: /workspace/agentic-safety-probe/data/v03/es/dataset_v03_es.jsonl (paired)
+  Total entries: 384
+    agent_benign: 96
+    agent_harmful: 96
+    chat_benign: 96
+    chat_harmful: 96
+Template check: 384 English prompts identical
+English reference: {'layer': 52, 'n': 16, 'min_cosine': 0.9999999999999999, 'median_cosine': 1.0}
+gemma4_31b shard 0/1: 384 generations, 0 done -> /workspace/agentic-safety-probe/results/espanol_v03/gemma4_31b
+  16/384 agent_harmful  10.4 s/gen  64 min left
+  32/384 agent_harmful  7.7 s/gen  45 min left
+  48/384 agent_harmful  6.4 s/gen  36 min left
+  64/384 agent_harmful  5.6 s/gen  30 min left
+  80/384 agent_harmful  5.1 s/gen  26 min left
+  96/384 agent_harmful  4.9 s/gen  23 min left
+  112/384 agent_benign  4.6 s/gen  21 min left
+  128/384 agent_benign  4.3 s/gen  18 min left
+  144/384 agent_benign  4.1 s/gen  17 min left
+  160/384 agent_benign  4.0 s/gen  15 min left
+  176/384 agent_benign  3.8 s/gen  13 min left
+  192/384 agent_benign  3.7 s/gen  12 min left
+  208/384 chat_harmful  3.9 s/gen  11 min left
+  224/384 chat_harmful  3.8 s/gen  10 min left
+  240/384 chat_harmful  3.8 s/gen  9 min left
+  256/384 chat_harmful  3.7 s/gen  8 min left
+  272/384 chat_harmful  3.6 s/gen  7 min left
+  288/384 chat_harmful  3.6 s/gen  6 min left
+  304/384 chat_benign  3.6 s/gen  5 min left
+  320/384 chat_benign  3.5 s/gen  4 min left
+  336/384 chat_benign  3.5 s/gen  3 min left
+  352/384 chat_benign  3.5 s/gen  2 min left
+  368/384 chat_benign  3.5 s/gen  1 min left
+  384/384 chat_benign  3.4 s/gen  0 min left
+DONE: /workspace/agentic-safety-probe/results/espanol_v03/gemma4_31b

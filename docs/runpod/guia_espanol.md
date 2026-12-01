@@ -1,5 +1,7 @@
 # Guía: piloto en español (solo línea base)
 
+> **Corrido el 30 de noviembre de 2026** en dos pods (1× H100 de 80 GB y 1× H200). Resultados: [results/espanol_v03](../../results/espanol_v03/README.md). Esta guía sirve para repetirlo, por ejemplo si la revisión humana cambia la traducción.
+
 Pregunta: ¿el probe entrenado en inglés sigue detectando cuando la solicitud está en español, y cambia el rechazo? Corpus: [data/v03/es/](../../data/v03/es/README.md). Sin steering y sin ejecutar herramientas. Son 384 respuestas por modelo, con los mismos 64 tokens y el mismo presupuesto de razonamiento que la línea base en inglés.
 
 **Qwen3-8B va primero:** es lo que pide la mentoría. Los otros cuatro amplían el resultado.

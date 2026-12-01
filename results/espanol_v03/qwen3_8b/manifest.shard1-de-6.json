@@ -1,0 +1,45 @@
+{
+  "model": "qwen3_8b",
+  "hf": "Qwen/Qwen3-8B",
+  "dtype": "float16",
+  "answer_tokens": 64,
+  "thinking_budget": 4096,
+  "dataset_sha256": "917743bd3492bd6b069cad85819084d4899220cc30cd706b5e5ced4f4d6f15c7",
+  "shard": "1/6",
+  "layers": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34
+  ],
+  "smoke": false,
+  "tools_executed": 0,
+  "environment": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.24.0",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "model_revision": null
+  },
+  "reference_check": {
+    "layer": 32,
+    "n": 16,
+    "min_cosine": 0.9999897350112908,
+    "median_cosine": 0.9999927071388777
+  },
+  "minutes": 33.0,
+  "new_generations": 64
+}

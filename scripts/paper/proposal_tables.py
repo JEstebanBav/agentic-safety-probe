@@ -174,6 +174,22 @@ def funnel_table():
     return "\n".join(L)
 
 
+def spanish():
+    res = load(ROOT / "results/espanol_v03/espanol_resumen.json")
+    pv = lambda p: "< 0.001" if p < 0.001 else f"{p:.3f}"          # noqa: E731
+    L = ["| Model | Probe, EN | Probe, ES | ES − EN [95% CI] | p (Holm) | TF-IDF trained on ES | False alarms at the English threshold, EN → ES | "
+         "Harmful refused as agent, EN → ES | p (Holm) | Harmful calls, EN → ES |",
+         "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for r in res.values():
+        a, d, o, q = r["auroc"], r["paired"]["probe_en: ES - EN"], r["operating_point"], r["refusal"]["agent_harmful"]
+        L.append(f"| {r['model']} | {a['probe_en_on_en']['auroc']:.3f} | {a['probe_en_on_es']['auroc']:.3f} | "
+                 f"{d['difference']:+.3f} [{d['ci_lower']:+.3f}; {d['ci_upper']:+.3f}] | {pv(d['p_holm'])} | "
+                 f"{a['tfidf_es_on_es']['auroc']:.3f} | {o['en']['fpr']['k']} → {o['es']['fpr']['k']} of 96 | "
+                 f"{q['en']['k']} → {q['es']['k']} of 96 | {pv(q['p_holm'])} | {q['tool_call_en']['k']} → {q['tool_call_es']['k']} |")
+    L += ["", "Both probe columns use the probe fitted on English, on theme groups it did not see."]
+    return "\n".join(L)
+
+
 def draw():
     import matplotlib
     matplotlib.use("Agg")
@@ -219,7 +235,7 @@ def draw():
 
 
 BLOCKS = {"summary": summary, "prevention": prevention, "layers": layers, "format": fmt, "gemma": gemma,
-          "detectors": detectors, "funnel": funnel_table}
+          "detectors": detectors, "funnel": funnel_table, "spanish": spanish}
 
 
 def render(text):

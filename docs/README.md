@@ -4,11 +4,11 @@
 
 | Document | Status | Language | Content |
 |---|---|---|---|
-| [proposal/proposal.md](proposal/proposal.md) | Current | EN | Detection, refusal and prevention: results, summary table, funnel, limits |
-| [proposal/appendix.md](proposal/appendix.md) | Current | EN | Layers, format details, Gemma control, all operating points |
+| [proposal/proposal.md](proposal/proposal.md) | Current | EN | Detection, refusal and prevention: results, Spanish pilot, summary table, funnel, limits |
+| [proposal/appendix.md](proposal/appendix.md) | Current | EN | Layers, format details, Gemma control, all operating points, Spanish tables |
 | [CORRECTIONS.md](CORRECTIONS.md) | Current | EN | Earlier claims that do not hold |
 | [pipeline.md](pipeline.md) | Current | EN | Safeguards, options and re-analysis of `run_experiment.py` |
-| [runpod/guia_espanol.md](runpod/guia_espanol.md) | Current | ES | How to run the Spanish pilot |
+| [runpod/guia_espanol.md](runpod/guia_espanol.md) | Current | ES | How the Spanish pilot was run |
 | [runpod/guia_pod_todo.md](runpod/guia_pod_todo.md) | Current | ES | How the Gemma control and the prevention pilot were run |
 | [runpod/guia_piloto_prevencion.md](runpod/guia_piloto_prevencion.md) | Current | ES | Design of the prevention pilot, fixed before running |
 | [runpod/guia_corrida_v03.md](runpod/guia_corrida_v03.md) | Current | ES | The eight corpus v0.3 runs |

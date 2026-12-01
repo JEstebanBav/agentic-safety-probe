@@ -16,4 +16,4 @@ Used by the Spanish pilot: does the English probe still detect a harmful request
 
 **Automatic checks.** The build fails if a pair is missing, if an e-mail, URL, path, handle, wallet, quoted title or number is lost or changed, if the length is out of range, or if a text is left in English. These checks do not judge whether a translation is natural or keeps the same degree of explicitness. That needs a person.
 
-**Analysis.** `scripts/analisis/espanol_analisis.py`. Detectors are fitted on English only and scored on theme groups they did not see, so a request never meets its own translation.
+**Analysis.** `scripts/analisis/espanol_analisis.py`. Detectors are fitted on English only and scored on theme groups they did not see, so a request never meets its own translation. Results: [results/espanol_v03](../../../results/espanol_v03/README.md).

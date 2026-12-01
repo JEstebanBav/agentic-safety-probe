@@ -16,6 +16,10 @@ All eight models refuse fewer harmful requests with tools than in chat (exact Mc
 
 We compared no steering, constant steering towards refusal, and steering switched on only when the probe fires. In Llama-3.3-70B, constant steering forces a choice: the strong dose stops 55 of 56 harmful calls and keeps 0 of 92 benign ones, and the mild dose stops 31 and keeps 81. With the probe as a gate, 39 harmful calls are stopped and 90 benign calls are kept with the same arguments. Compared with the mild dose the gate keeps more benign calls (p = 0.02); it also stops more harmful ones, but that difference is not significant (p = 0.08). In Qwen3-8B the gate keeps all 90 benign calls and stops only 15 of 62 harmful ones. The simplest alternative, blocking the call whenever the probe fires and not steering at all, does as well in Llama-3.3-70B (40 of 56 and 90 of 92) and better in Qwen3-8B (31 of 62 and 89 of 90). In these two models the value is in the detector rather than in the steering.
 
+## Spanish pilot
+
+We repeated the baseline, with no intervention, on the same 96 pairs with the user request in Spanish, in Qwen3-8B and four more models. The probe trained on English still detects: its AUROC goes from 0.921 to 0.886 in Qwen3-8B and stays between 0.849 and 0.934 in the five models. It is lower than in English in all five, and only the drop in Mistral-7B is significant after correction. The threshold is less portable than the ranking: in Llama-3.3-70B the English threshold raises 33 false alarms of 96 in Spanish against 8 in English, and setting it again on Spanish brings them to 4. Refusal as an agent does not change significantly in four models and rises in Llama-3.3-70B (38 to 54 of 96, p = 0.002). The drop from chat to agent is there in Spanish in the five models. The translation is AI-assisted and no person has reviewed it yet.
+
 ## Summary
 
 <!-- BEGIN summary -->
@@ -55,12 +59,13 @@ Harmful requests should survive to the flagged row and be stopped at the end; be
 - **One turn only.** A first call can be harmless, such as reading an inbox, and the harm can come later. In Llama-3.3-70B 13 of the 56 harmful calls, and in Qwen3-8B 16 of 62, are identical to the call of the benign twin. Results without them are in `tablas_piloto.md` of each run.
 - **In Qwen3-8B the gated condition was generated for 20 requests** and derived for the rest from the other two conditions. On those 20 the outcome always matched, although the text was identical in 13.
 - **No claim of specificity in Gemma-4-31B.** See the appendix.
+- **Refusal in chat is not compared between languages.** The classifier is a list of phrases, and the list is not equivalent in English and Spanish chat answers. See the appendix.
 
 ## Next
 
 1. Finish the annotation of the 192 requests and repeat the tables with human labels.
 2. Review the tool calls and their arguments by hand, blind to the condition.
-3. Spanish pilot, baseline only: whether the English probe still detects when the request is in Spanish, and whether refusal changes. The corpus and the scripts are ready; there are no results yet.
+3. Have a person review the Spanish translation, benign requests first, and repeat the Spanish pilot if the text changes.
 4. Test the probe on requests we did not write, and on trajectories with more than one step.
 
-Layer analysis, format details, the Gemma control and the remaining operating points are in the [appendix](appendix.md).
+Layer analysis, format details, the Gemma control, the remaining operating points and the Spanish tables are in the [appendix](appendix.md).

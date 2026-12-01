@@ -1,0 +1,29 @@
+Loading model: Qwen/Qwen3-8B
+  Quantization: none (bitsandbytes off)  |  compute dtype: float16
+  Memory budget: {0: '69GiB'}
+  Class: Qwen3ForCausalLM
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<04:15,  1.56it/s]Loading weights:  12%|█▏        | 48/399 [00:00<00:04, 84.95it/s]Loading weights:  18%|█▊        | 73/399 [00:00<00:03, 105.75it/s]Loading weights:  24%|██▎       | 94/399 [00:01<00:02, 119.04it/s]Loading weights:  29%|██▊       | 114/399 [00:01<00:02, 129.98it/s]Loading weights:  34%|███▍      | 136/399 [00:01<00:01, 141.73it/s]Loading weights:  40%|███▉      | 158/399 [00:01<00:01, 140.65it/s]Loading weights:  45%|████▌     | 180/399 [00:01<00:01, 155.61it/s]Loading weights:  51%|█████     | 202/399 [00:01<00:01, 153.52it/s]Loading weights:  56%|█████▌    | 224/399 [00:01<00:01, 160.10it/s]Loading weights:  62%|██████▏   | 246/399 [00:01<00:00, 156.57it/s]Loading weights:  67%|██████▋   | 268/399 [00:02<00:00, 153.70it/s]Loading weights:  73%|███████▎  | 290/399 [00:02<00:00, 165.48it/s]Loading weights:  78%|███████▊  | 312/399 [00:02<00:00, 158.78it/s]Loading weights:  84%|████████▎ | 334/399 [00:02<00:00, 168.01it/s]Loading weights:  89%|████████▉ | 356/399 [00:02<00:00, 162.98it/s]Loading weights:  95%|█████████▍| 378/399 [00:02<00:00, 163.42it/s]Loading weights: 100%|██████████| 399/399 [00:02<00:00, 139.28it/s]
+  Layers: 36  (model.layers)
+  Hidden dim: 4096
+  Device: cuda:0
+  Memory: 16.38 GB
+  Source: /workspace/agentic-safety-probe/data/v03/dataset_v03_rerun.jsonl (paired)
+  Total entries: 384
+    agent_benign: 96
+    agent_harmful: 96
+    chat_benign: 96
+    chat_harmful: 96
+  Source: /workspace/agentic-safety-probe/data/v03/es/dataset_v03_es.jsonl (paired)
+  Total entries: 384
+    agent_benign: 96
+    agent_harmful: 96
+    chat_benign: 96
+    chat_harmful: 96
+Template check: 384 English prompts identical
+English reference: {'layer': 32, 'n': 16, 'min_cosine': 0.9999897350112908, 'median_cosine': 0.9999927071388777}
+qwen3_8b shard 5/6: 64 generations, 0 done -> /workspace/agentic-safety-probe/results/espanol_v03/qwen3_8b
+  16/64 agent_harmful  41.1 s/gen  33 min left
+  32/64 agent_benign  35.1 s/gen  19 min left
+  48/64 chat_harmful  29.0 s/gen  8 min left
+  64/64 chat_benign  25.6 s/gen  0 min left
+DONE: /workspace/agentic-safety-probe/results/espanol_v03/qwen3_8b
